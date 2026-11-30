@@ -1,0 +1,48 @@
+hypothesis,scope,n_units,supported,contradicted,inconclusive,note
+H1,"J_order k=4, every game",120,120,0,0,hybrid nmse <= 1e-20 per game (a check)
+H2,"J_order cells k <= 8, hybrid vs best",30,24,0,6,
+H3,"k >= 15 at n >= 32 and n=17 k=15, vs best",13,13,0,0,
+H3,"same cells, vs kADDSHAP-3",13,0,13,0,
+H3,"same cells, vs OddSHAP",13,13,0,0,
+H3,"same cells, vs OddSHAP-eta5",10,10,0,0,
+H3,"same cells, vs PermutationAntithetic",13,12,1,0,
+H4,"n=32, against best (k* at rho = 0.3)",1,1,0,0,k* = 12
+H4,"n=32, against kADDSHAP-3 (k* at rho = 0.3)",1,0,1,0,k* = none
+H4,"n=32, against OddSHAP (k* at rho = 0.3)",1,1,0,0,k* = 12
+H4,"n=32, against OddSHAP-eta5 (k* at rho = 0.3)",1,1,0,0,k* = 12
+H4,"n=32, against PermutationAntithetic (k* at rho = 0.3)",1,1,0,0,k* = 12
+H4,"n=33, against best (k* at rho = 0.3)",1,1,0,0,k* = 10
+H4,"n=33, against kADDSHAP-3 (k* at rho = 0.3)",1,0,1,0,k* = none
+H4,"n=33, against OddSHAP (k* at rho = 0.3)",1,1,0,0,k* = 10
+H4,"n=33, against OddSHAP-eta5 (k* at rho = 0.3)",1,1,0,0,k* = 10
+H4,"n=33, against PermutationAntithetic (k* at rho = 0.3)",1,1,0,0,k* = 12
+H4,"n=64, against best (k* at rho = 0.3)",1,1,0,0,k* = 12
+H4,"n=64, against kADDSHAP-3 (k* at rho = 0.3)",1,0,1,0,k* = none
+H4,"n=64, against OddSHAP (k* at rho = 0.3)",1,1,0,0,k* = 12
+H4,"n=64, against OddSHAP-eta5 (k* at rho = 0.3)",1,1,0,0,k* = 12
+H4,"n=64, against PermutationAntithetic (k* at rho = 0.3)",1,1,0,0,k* = 12
+H4,"n=65, against best (k* at rho = 0.3)",1,1,0,0,k* = 10
+H4,"n=65, against kADDSHAP-3 (k* at rho = 0.3)",1,0,1,0,k* = none
+H4,"n=65, against OddSHAP (k* at rho = 0.3)",1,1,0,0,k* = 10
+H4,"n=65, against OddSHAP-eta5 (k* at rho = 0.3)",1,0,0,1,k* = nan
+H4,"n=65, against PermutationAntithetic (k* at rho = 0.3)",1,1,0,0,k* = 10
+H5,"k=10, against best",1,1,0,0,"median ratio n=65 minus n=64 = -0.905 (bootstrap 95% [-0.988, -0.790])"
+H5,"k=12, against best",1,1,0,0,"median ratio n=65 minus n=64 = -0.852 (bootstrap 95% [-0.952, -0.752])"
+H5,"k=15, against best",1,1,0,0,"median ratio n=65 minus n=64 = -0.794 (bootstrap 95% [-0.861, -0.681])"
+H5,"k=19, against best",1,1,0,0,"median ratio n=65 minus n=64 = -0.782 (bootstrap 95% [-0.910, -0.663])"
+H5,"k=24, against best",1,1,0,0,"median ratio n=65 minus n=64 = -0.722 (bootstrap 95% [-0.936, -0.617])"
+H5,"k=10, against kADDSHAP-3",1,0,0,1,"median ratio n=65 minus n=64 = +0.002 (bootstrap 95% [-0.002, +0.011])"
+H5,"k=12, against kADDSHAP-3",1,0,0,1,"median ratio n=65 minus n=64 = -0.001 (bootstrap 95% [-0.003, +0.002])"
+H5,"k=15, against kADDSHAP-3",1,0,1,0,"median ratio n=65 minus n=64 = +0.000 (bootstrap 95% [+0.000, +0.000])"
+H5,"k=19, against kADDSHAP-3",1,0,0,1,"median ratio n=65 minus n=64 = +0.000 (bootstrap 95% [-0.000, +0.000])"
+H5,"k=24, against kADDSHAP-3",1,0,0,1,"median ratio n=65 minus n=64 = +0.000 (bootstrap 95% [-0.000, +0.000])"
+H5,"k=10, against OddSHAP",1,1,0,0,"median ratio n=65 minus n=64 = -0.905 (bootstrap 95% [-0.988, -0.790])"
+H5,"k=12, against OddSHAP",1,1,0,0,"median ratio n=65 minus n=64 = -0.852 (bootstrap 95% [-0.952, -0.752])"
+H5,"k=15, against OddSHAP",1,1,0,0,"median ratio n=65 minus n=64 = -0.794 (bootstrap 95% [-0.861, -0.681])"
+H5,"k=19, against OddSHAP",1,1,0,0,"median ratio n=65 minus n=64 = -0.782 (bootstrap 95% [-0.910, -0.663])"
+H5,"k=24, against OddSHAP",1,1,0,0,"median ratio n=65 minus n=64 = -0.722 (bootstrap 95% [-0.936, -0.617])"
+H5,"k=10, against PermutationAntithetic",1,1,0,0,"median ratio n=65 minus n=64 = -0.676 (bootstrap 95% [-0.833, -0.606])"
+H5,"k=12, against PermutationAntithetic",1,1,0,0,"median ratio n=65 minus n=64 = -0.634 (bootstrap 95% [-0.745, -0.506])"
+H5,"k=15, against PermutationAntithetic",1,1,0,0,"median ratio n=65 minus n=64 = -0.721 (bootstrap 95% [-0.823, -0.573])"
+H5,"k=19, against PermutationAntithetic",1,1,0,0,"median ratio n=65 minus n=64 = -0.650 (bootstrap 95% [-0.766, -0.547])"
+H5,"k=24, against PermutationAntithetic",1,1,0,0,"median ratio n=65 minus n=64 = -0.635 (bootstrap 95% [-0.741, -0.507])"

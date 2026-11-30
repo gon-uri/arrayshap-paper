@@ -1,0 +1,14 @@
+file,method,n,coalitions,adjust,efficiency_gap,max_abs_values_minus_raw,max_abs_value,pair_index_rule
+examples/showcase_text/v2_qwen3.5-4b/expl_main.shapcub.npz,enumeration,8,256,True,1.1102230246251565e-15,2.220446049250313e-16,1.0599927834102085,exact
+examples/showcase_image/expl_cats_chair_count.shapcub.npz,enumeration,9,512,True,-7.105427357601002e-15,8.881784197001252e-16,7.990831886062998,exact
+examples/showcase_image/expl_cats_chair_count_grey.shapcub.npz,enumeration,9,512,True,-3.552713678800501e-15,4.440892098500626e-16,10.260205892433877,exact
+examples/showcase_image/expl_cats_chair_yes.shapcub.npz,enumeration,9,512,True,0.0,0.0,3.907700519732561,exact
+examples/showcase_image/expl_cats_chair_yes_grey.shapcub.npz,enumeration,9,512,True,7.105427357601002e-15,8.881784197001252e-16,6.3720179072169705,exact
+examples/showcase_image/expl_cats_ehrenbach_count.shapcub.npz,enumeration,9,512,True,-7.105427357601002e-15,8.881784197001252e-16,7.402027837183858,exact
+examples/showcase_image/expl_cats_ehrenbach_count_grey.shapcub.npz,enumeration,9,512,True,-2.1316282072803006e-14,2.6645352591003757e-15,6.907684242482421,exact
+examples/showcase_image/expl_cats_ehrenbach_count_slic12_hybrid.shapcub.npz,hybrid,12,412,True,2.096420923807189,0.1747017436505991,2.561387727566835,simpson+projection
+examples/showcase_image/expl_cats_ehrenbach_yes.shapcub.npz,enumeration,9,512,True,-1.7763568394002505e-15,2.220446049250313e-16,5.611216437051239,exact
+examples/showcase_image/expl_cats_ehrenbach_yes_grey.shapcub.npz,enumeration,9,512,True,0.0,0.0,8.776357234710295,exact
+examples/showcase_image/expl_cats_ehrenbach_yes_slic12_hybrid.shapcub.npz,hybrid,12,412,True,0.1061566428269618,0.008846386902246817,3.021768136701199,simpson+projection
+examples/showcase_image/expl_staffordshire_dogs_count.shapcub.npz,enumeration,8,256,True,6.217248937900877e-15,8.881784197001252e-16,3.186447254950865,exact
+examples/showcase_image/expl_staffordshire_dogs_yes.shapcub.npz,enumeration,8,256,True,-1.7763568394002505e-15,4.440892098500626e-16,3.723837006124236,exact

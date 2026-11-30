@@ -1,0 +1,26 @@
+dataset,n,method,family,status,n_distinct,seconds,solver,surrogate
+bike_sharing,12,KernelSHAP,KernelSHAP,ok,26,0.0022162500536069274,,
+bike_sharing,12,LeverageSHAP,Leverage SHAP,ok,26,0.0015485829208046198,,
+bike_sharing,12,kADDSHAP-2,kADD-SHAP-2,ok,26,0.0023783339420333505,,
+bike_sharing,12,kADDSHAP-2-unpaired,kADD-SHAP-2,ok,26,0.004161834018304944,,
+bike_sharing,12,kADDSHAP-3,kADD-SHAP-3,ok,26,0.0036139580188319087,,
+bike_sharing,12,PolySHAP-3,PolySHAP-3,ok,26,0.004633625037968159,,
+bike_sharing,12,OddSHAP,OddSHAP,ok,26,0.09260350000113249,,LGBMRegressor
+bike_sharing,12,OddSHAP-eta,OddSHAP,ok,26,0.00617541593965143,,LGBMRegressor
+bike_sharing,12,OddSHAP-eta5,OddSHAP (tuned),ok,26,0.004890957963652909,,LGBMRegressor
+bike_sharing,12,RegressionMSR,RegressionMSR,ok,26,0.028004667023196816,,
+bike_sharing,12,Permutation,permutation,ok,24,0.002530957921408117,,
+bike_sharing,12,PermutationAntithetic,antithetic permutation,ok,24,0.00194191699847579,,
+bike_sharing,12,SVARM,SVARM,ok,26,0.012654875055886805,,
+nhanesi,79,KernelSHAP,KernelSHAP,ok,160,0.012021582922898233,,
+nhanesi,79,LeverageSHAP,Leverage SHAP,ok,160,0.008970540948212147,,
+nhanesi,79,kADDSHAP-2,kADD-SHAP-2,ok,160,0.10333883401472121,,
+nhanesi,79,kADDSHAP-2-unpaired,kADD-SHAP-2,ok,160,0.09853033302351832,,
+nhanesi,79,kADDSHAP-3,kADD-SHAP-3,ok,160,0.07525258301757276,kadd_kernel path=odd order=3 rows=79 rank=79 gap=inf minpiv=0.191 rtol=1e-08 separated=1 unpaired=0,
+nhanesi,79,OddSHAP,OddSHAP,ok,160,0.026442207978107035,,LGBMRegressor
+nhanesi,79,OddSHAP-eta,OddSHAP,ok,160,0.02372441708575934,,LGBMRegressor
+nhanesi,79,OddSHAP-eta5,OddSHAP (tuned),ok,160,0.02241804194636643,,LGBMRegressor
+nhanesi,79,RegressionMSR,RegressionMSR,ok,160,0.030098875053226948,,
+nhanesi,79,Permutation,permutation,ok,158,0.007502250024117529,,
+nhanesi,79,PermutationAntithetic,antithetic permutation,ok,158,0.006938833044841886,,
+nhanesi,79,SVARM,SVARM,ok,160,0.3567279999842867,,

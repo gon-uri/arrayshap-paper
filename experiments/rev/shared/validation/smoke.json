@@ -1,0 +1,15 @@
+{
+ "part": "smoke",
+ "passed": true,
+ "n_rows": 25,
+ "finished": "2026-11-14 02:38:59",
+ "versions": {
+  "python": "3.12.15",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "shapiq": "1.8.0",
+  "machine": "arm64",
+  "system": "Darwin"
+ },
+ "wall_seconds": 4.493095915997401
+}

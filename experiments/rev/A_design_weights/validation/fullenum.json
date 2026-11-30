@@ -1,0 +1,121 @@
+{
+ "part": "fullenum",
+ "passed": true,
+ "seconds": 5.4,
+ "n_comparisons": 16,
+ "records": [
+  {
+   "game": 0,
+   "estimator": "KernelSHAP",
+   "nmse": 8.011090989022919e-13,
+   "tol": 1e-10,
+   "ok": true
+  },
+  {
+   "game": 0,
+   "estimator": "kADDSHAP-2",
+   "nmse": 1.3471681532597912e-18,
+   "tol": 1e-16,
+   "ok": true
+  },
+  {
+   "game": 0,
+   "estimator": "kADDSHAP-3",
+   "nmse": 6.262489240942078e-21,
+   "tol": 1e-16,
+   "ok": true
+  },
+  {
+   "game": 0,
+   "estimator": "OddSHAP",
+   "nmse": 2.2180752605753514e-30,
+   "tol": 1e-16,
+   "ok": true
+  },
+  {
+   "game": 0,
+   "estimator": "OddSHAP-eta5",
+   "nmse": 2.2180752605753514e-30,
+   "tol": 1e-16,
+   "ok": true
+  },
+  {
+   "game": 0,
+   "estimator": "PolySHAP-3",
+   "nmse": 9.696759209961018e-30,
+   "tol": 1e-16,
+   "ok": true
+  },
+  {
+   "game": 0,
+   "estimator": "kernel solver order 3",
+   "nmse": 2.700395945478456e-30,
+   "tol": 1e-16,
+   "ok": true
+  },
+  {
+   "game": 0,
+   "estimator": "kernel solver order 5",
+   "nmse": 6.666958978838663e-29,
+   "tol": 1e-16,
+   "ok": true
+  },
+  {
+   "game": 1,
+   "estimator": "KernelSHAP",
+   "nmse": 6.279734082446561e-13,
+   "tol": 1e-10,
+   "ok": true
+  },
+  {
+   "game": 1,
+   "estimator": "kADDSHAP-2",
+   "nmse": 1.4911150811733549e-18,
+   "tol": 1e-16,
+   "ok": true
+  },
+  {
+   "game": 1,
+   "estimator": "kADDSHAP-3",
+   "nmse": 6.696529855688885e-21,
+   "tol": 1e-16,
+   "ok": true
+  },
+  {
+   "game": 1,
+   "estimator": "OddSHAP",
+   "nmse": 2.7300895140594688e-30,
+   "tol": 1e-16,
+   "ok": true
+  },
+  {
+   "game": 1,
+   "estimator": "OddSHAP-eta5",
+   "nmse": 2.7300895140594688e-30,
+   "tol": 1e-16,
+   "ok": true
+  },
+  {
+   "game": 1,
+   "estimator": "PolySHAP-3",
+   "nmse": 7.642673421215336e-29,
+   "tol": 1e-16,
+   "ok": true
+  },
+  {
+   "game": 1,
+   "estimator": "kernel solver order 3",
+   "nmse": 1.5598647985854007e-30,
+   "tol": 1e-16,
+   "ok": true
+  },
+  {
+   "game": 1,
+   "estimator": "kernel solver order 5",
+   "nmse": 7.164495663542499e-29,
+   "tol": 1e-16,
+   "ok": true
+  }
+ ],
+ "date": "2026-11-14 02:12"
+}

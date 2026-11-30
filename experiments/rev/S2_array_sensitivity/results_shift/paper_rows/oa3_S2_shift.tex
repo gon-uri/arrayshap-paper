@@ -1,0 +1,45 @@
+% generated from experiments/rev/S2_array_sensitivity/results_shift/settings_shift.csv (shifted rule); do not edit by hand
+\begin{table}[!t]
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}l l r r l r r r r@{}}
+\toprule
+ & & & \multicolumn{3}{c}{ratio of squared errors} & \multicolumn{2}{c}{better (\%)} & \\
+\cmidrule(lr){4-6}\cmidrule(lr){7-8}
+model & data set & $n$ & benchmark & redrawn [5\%, 95\%] & smallest & columns & flips & pctl. \\
+\midrule
+depth 6 & Bike sharing & 12 & 49 & 39 [30, 53] & 23 & 100 & 100 & 64 \\
+depth 6 & Forest fires & 13 & 49 & 39 [25, 76] & 20 & 100 & 100 & 70 \\
+depth 6 & Adult census & 14 & 24 & 32 [25, 42] & 22 & 100 & 100 & 66 \\
+depth 6 & Real estate & 15 & 28 & 27 [22, 47] & 18 & 100 & 100 & 46 \\
+depth 6 & Breast cancer & 30 & 70 & 119 [73, 313] & 52 & 100 & 100 & 100 \\
+depth 6 & NHANES\,I & 79 & 1.9e9 & 3.6e9 [2.2e9, 4.0e9] & 1.9e9 & 100 & 100 & 100 \\
+depth 6 & Communities & 101 & 686 & 448 [284, 730] & 245 & 100 & 100 & 0 \\
+\addlinespace
+forest & Bike sharing & 12 & 31 & 43 [30, 57] & 25 & 100 & 100 & 98 \\
+forest & Forest fires & 13 & 32 & 35 [26, 48] & 20 & 100 & 100 & 95 \\
+forest & Adult census & 14 & 25 & 24 [20, 31] & 15 & 100 & 100 & 28 \\
+forest & Real estate & 15 & 29 & 22 [17, 31] & 15 & 100 & 100 & 27 \\
+forest & Breast cancer & 30 & 416 & 193 [99, 431] & 69 & 100 & 100 & 0 \\
+forest & NHANES\,I & 79 & 47 & 29 [16, 66] & 14 & 100 & 100 & 20 \\
+forest & Communities & 101 & 110 & 97 [81, 125] & 70 & 100 & 100 & 90 \\
+\addlinespace
+SVM & Bike sharing & 12 & 44 & 60 [48, 73] & 43 & 100 & 100 & 88 \\
+SVM & Adult census & 14 & 43 & 44 [34, 53] & 30 & 100 & 100 & 47 \\
+SVM & Real estate & 15 & 71 & 62 [49, 80] & 44 & 100 & 100 & 26 \\
+SVM & Breast cancer & 16 & 800 & 780 [657, 955] & 573 & 100 & 100 & 73 \\
+\addlinespace
+network & Bike sharing & 12 & 14 & 13 [11, 16] & 9.3 & 100 & 100 & 70 \\
+network & Adult census & 14 & 6.6 & 6.5 [5.7, 7.9] & 4.6 & 100 & 100 & 13 \\
+network & Real estate & 15 & 14 & 12 [9.0, 15] & 7.5 & 100 & 100 & 25 \\
+network & Breast cancer & 16 & 3.6 & 3.9 [3.4, 4.5] & 2.8 & 100 & 100 & 42 \\
+\addlinespace
+kNN & Bike sharing & 12 & 7.7 & 6.6 [5.7, 7.9] & 5.1 & 100 & 100 & 82 \\
+kNN & Adult census & 14 & 7.0 & 7.2 [6.1, 8.3] & 5.4 & 100 & 100 & 46 \\
+kNN & Real estate & 15 & 4.8 & 5.3 [4.3, 6.4] & 3.7 & 100 & 100 & 39 \\
+kNN & Breast cancer & 16 & 3.6 & 4.2 [3.6, 4.9] & 2.6 & 100 & 100 & 72 \\
+\bottomrule
+\end{tabular}
+\caption{Item S2: the hybrid against the best baseline of the benchmark, at the hybrid's budget, with the orthogonal array redrawn for every explanation (200 draws per setting; 20 at 30, 79 and 101 features). Ratio: median over the 30 explanations of the baseline's normalised squared error over the hybrid's (above one: the hybrid more accurate); depth 6: boosted trees of depth 6; forest: random forest; kNN: nearest neighbours; benchmark: the array of the article; redrawn: over the draws with a new random choice of columns, as the library makes it; smallest: over the draws of both arms. Better: share of draws with the verdict ``better'', with new columns and with new columns and random flips. Pctl.: share of redrawn arrays (new columns) whose median relative error is below the benchmark array's (0: the benchmark's array was the best drawn). The baseline's errors are held fixed. Shifted rule: every estimate, the hybrid's and the baseline's, minus its efficiency gap over $n$; the best baseline is the best shifted one.}
+\label{oa3:tab:S2}% shifted version
+\end{table}

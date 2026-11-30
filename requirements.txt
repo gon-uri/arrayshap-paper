@@ -1,0 +1,32 @@
+# Python 3.12. Install with:  pip install -r requirements.txt
+
+# the library (ArraySHAP and the other rules) and the baselines
+# shapcub is not on PyPI: install the tagged release from its repository
+shapcub @ git+https://github.com/gon-uri/shapcub@v0.2.0
+shapiq==1.8.0
+
+# experiments, tables and figures
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.1.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+lightgbm==4.7.0
+shap==0.54.1
+joblib==1.6.0
+threadpoolctl==3.8.0
+psutil==7.2.2
+packaging==26.3
+mpmath==1.3.0
+matplotlib==3.11.2
+pypdf==7.0.1
+pillow==13.0.0
+pytest==9.2.0
+
+# text and image experiments only (experiments/rev/F_media, experiments/rev/Y_fresh_media)
+torch==2.15.0
+transformers==5.22.2
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface-hub==2.4.0
+scikit-image==0.26.0

@@ -1,0 +1,15 @@
+# Item Y, GPU node: used ONLY if item F's GPU virtual environment is missing or does not
+# have F's recorded versions (slurm/y_env.sh). Exact pins = item F's pip freeze
+# (F_media/results/cluster_logs/f_pip_freeze_gpu.txt, copied as constraints_gpu_f.txt, which pins every
+# dependency as well). Torch is the node's system PyTorch 2.10.0+cu128 (--system-site-packages), never
+# downloaded. Licences: numpy/scipy/scikit-image/pandas BSD-3, pillow MIT-CMU (MIT-style), transformers/
+# tokenizers/safetensors/huggingface_hub Apache-2.0; torchvision BSD-3 (installed separately, --no-deps).
+transformers==5.22.2
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface_hub==2.4.0
+scikit-image==0.26.0
+numpy==2.4.6
+scipy==1.17.1
+pillow==13.0.0
+pandas==3.1.1

@@ -1,0 +1,374 @@
+# written by paper/common/fig_media.py from the saved explanations of the image and text examples (no model call)
+text players: weather, sister, library, employers, bakery, museum, cities, trains
+text n players: 8
+text coalitions evaluated: 256
+text model calls: 17
+text method: enumeration
+text verdict: No warning: all 256 coalitions were evaluated, so the values are exact up to rounding.
+text prediction (full text, log-odds): 2.410098075867
+text reference (empty text, log-odds): 0.575235366821
+text value weather: -0.055647187006
+text value sister: -0.031864279792
+text value library: 0.234570564542
+text value employers: 0.441639675413
+text value bakery: -0.012374991462
+text value museum: 0.209739131019
+text value cities: 1.05999278341
+text value trains: -0.011192987079
+text efficiency gap: 0.0
+text full context weather: 0.001832008362
+text full context sister: 1.427047729492
+text full context library: 0.759226799011
+text full context employers: 1.954649925232
+text full context bakery: 0.301089286804
+text full context museum: 0.264346122742
+text full context cities: 2.714385986328
+text full context trains: 0.261672019958
+text value rank of sister (by value, of 8): 7
+text distractors with a value above sister: library, bakery, museum, trains
+text triple absent: 2.650385856628
+text triple present: 1.199157714844
+text triple index: 1.925640169779
+text triple guarantees: {"absent": "exact for every model", "present": "exact for every model", "index": "exact for every model"}
+text triple rank (by |index|): 1
+text triple next largest |index|: 0.408520205816
+text number of triples: 56
+text triple index / next largest: 4.713696268548
+text cell others absent: none: 0.575235366821
+text cell others present: none: 0.295796394348
+text cell others absent: sister: -0.023517608643
+text cell others present: sister: -0.4964427948
+text cell others absent: employers: 0.177628517151
+text cell others present: employers: -0.030310630798
+text cell others absent: cities: 0.196949005127
+text cell others present: cities: 0.745820045471
+text cell others absent: sister + employers: -1.705367088318
+text cell others present: sister + employers: -0.304287910461
+text cell others absent: sister + cities: -0.10425567627
+text cell others present: sister + cities: 0.455448150635
+text cell others absent: employers + cities: 0.586943626404
+text cell others present: employers + cities: 0.983050346375
+text cell others absent: sister + employers + cities: 1.651882171631
+text cell others present: sister + employers + cities: 2.410098075867
+text pair sister x employers absent: -1.284242630005
+text pair sister x employers present: 1.717419624329
+text pair sister x employers index: 0.533657339641
+text pair sister x employers rank (of 28, by |index|): 3
+text pair employers x cities absent: 0.787601470947
+text pair employers x cities present: 1.762495040894
+text pair employers x cities index: 1.494414102463
+text pair employers x cities rank (of 28, by |index|): 1
+text pair sister x cities absent: 0.297548294067
+text pair sister x cities present: 1.701025009155
+text pair sister x cities index: 1.11848797344
+text pair sister x cities rank (of 28, by |index|): 2
+text pairs drawn in the figure: 8
+text pairs not drawn (summed): 20
+text probability prediction: 0.917594098199
+text probability reference: 0.639970328995
+text probability triple absent: 0.516276436156
+text probability triple present: 0.129090192389
+text probability triple index: 0.348263566752
+text probability triple rank: 1
+text probability triple next largest |index|: 0.095543507194
+text probability value weather: -0.011908344694
+text probability value sister: -0.044036804888
+text probability value library: 0.032140346887
+text probability value employers: 0.067762039978
+text probability value bakery: -0.010787142845
+text probability value museum: 0.042578695999
+text probability value cities: 0.212558802796
+text probability value trains: -0.01068382403
+text empty text, other rendering (no space after 'Notes:'): 0.627378003147
+text other rendering: triple absent: 2.598243220303
+text other rendering: triple index: 1.916949730392
+text other rendering: triple rank: 1
+text other rendering: next largest |index|: 0.417210645203
+text other rendering: largest change of a value: 0.006517829541
+text other rendering: largest difference on the other 255 coalitions: 6.1506996e-05
+text flip sister: full text: -3.98671980102
+text flip sister: facts only: -4.834087162902
+text flip employers: full text: -3.131025244664
+text flip employers: facts only: -3.893000316762
+text flip cities: full text: -5.237334542903
+text flip cities: facts only: -5.402957275247
+text flip sister + employers: full text: 3.04158831241
+text flip sister + employers: facts only: 2.932691913206
+text flip sister + cities: full text: 1.619897719801
+text flip sister + cities: facts only: 2.5489586762
+text flip employers + cities: full text: -1.24537596512
+text flip employers + cities: facts only: 1.727644907235
+text flip all three: full text: -4.031145306585
+text flip all three: facts only: -4.464717920393
+text flips with the expected sign, full text (of 8 incl. none): 7
+text flips with the expected sign, facts only (of 8 incl. none): 8
+text filler: triple absent: 0.995938316643
+text filler: triple present: 1.082143640675
+text filler: full text: 2.410094350947
+text reword: triple absent: 1.710282744619
+text reword: triple present: 2.581935564603
+text reword: full text: 2.232891779791
+text variant main: full text: 2.410098075867
+text variant main: reference: 0.575235366821
+text variant main: values sister / employers / cities: -0.0319 / +0.4416 / +1.0600
+text variant main: largest |value| of a distractor: 0.234570564542
+text variant main: triple absent / present / index: +2.6504 / +1.1992 / +1.9256
+text variant main: triple rank / next largest |index|: 1 / 0.4085
+text variant main: probability-scale triple index / rank: +0.3483 / 1
+text variant rename1: full text: 5.1737241745
+text variant rename1: reference: 1.009052276611
+text variant rename1: values sister / employers / cities: +0.3437 / +1.6432 / +2.0041
+text variant rename1: largest |value| of a distractor: 0.276563895316
+text variant rename1: triple absent / present / index: +4.3291 / +4.8186 / +4.5752
+text variant rename1: triple rank / next largest |index|: 1 / 1.5048
+text variant rename1: probability-scale triple index / rank: +0.5486 / 1
+text variant rename2: full text: 3.819632530212
+text variant rename2: reference: -0.241815567017
+text variant rename2: values sister / employers / cities: +0.2516 / +0.8191 / +2.8573
+text variant rename2: largest |value| of a distractor: 0.240321713402
+text variant rename2: triple absent / present / index: +6.3972 / +5.5921 / +5.7830
+text variant rename2: triple rank / next largest |index|: 1 / 0.8513
+text variant rename2: probability-scale triple index / rank: +0.5895 / 1
+text variant rename3: full text: 3.592448234558
+text variant rename3: reference: 0.94454574585
+text variant rename3: values sister / employers / cities: +0.5628 / +1.1032 / +0.8597
+text variant rename3: largest |value| of a distractor: 0.179547217914
+text variant rename3: triple absent / present / index: +2.0806 / +2.1269 / +1.6654
+text variant rename3: triple rank / next largest |index|: 1 / 1.1293
+text variant rename3: probability-scale triple index / rank: +0.1032 / 2
+text variant reorder: full text: 1.95117855072
+text variant reorder: reference: 0.575235366821
+text variant reorder: values sister / employers / cities: +0.4206 / +0.4312 / +0.7876
+text variant reorder: largest |value| of a distractor: 0.235112765857
+text variant reorder: triple absent / present / index: +0.0531 / +1.4114 / +1.1477
+text variant reorder: triple rank / next largest |index|: 1 / 0.6500
+text variant reorder: probability-scale triple index / rank: +0.1918 / 1
+text variant placeholder: full text: 2.410098075867
+text variant placeholder: reference: 0.517286300659
+text variant placeholder: values sister / employers / cities: +0.0139 / +0.5505 / +1.1138
+text variant placeholder: largest |value| of a distractor: 0.242362583251
+text variant placeholder: triple absent / present / index: +2.6603 / +1.2421 / +2.1185
+text variant placeholder: triple rank / next largest |index|: 1 / 0.5205
+text variant placeholder: probability-scale triple index / rank: +0.3810 / 1
+text variant swap_options: full text: 4.108901023865
+text variant swap_options: reference: -0.423853874207
+text variant swap_options: values sister / employers / cities: +1.5066 / +1.3894 / +1.3800
+text variant swap_options: largest |value| of a distractor: 0.443747736159
+text variant swap_options: triple absent / present / index: +1.1433 / +2.0910 / +1.7828
+text variant swap_options: triple rank / next largest |index|: 1 / 0.5771
+text variant swap_options: probability-scale triple index / rank: +0.0215 / 24
+text variant oneword: full text: 0.888963699341
+text variant oneword: reference: 1.668796539307
+text variant oneword: values sister / employers / cities: -0.2149 / -0.2966 / +0.0242
+text variant oneword: largest |value| of a distractor: 0.175882516021
+text variant oneword: triple absent / present / index: -1.5228 / +1.3979 / +1.5588
+text variant oneword: triple rank / next largest |index|: 1 / 1.2201
+text variant oneword: probability-scale triple index / rank: +0.3660 / 1
+text variants (design runs incl. main): 7
+text variants: triple rank 1: 7
+text variants: triple index min: 1.147701565425
+text variants: triple index max: 5.783025042216
+text variants: next largest |index| min: 0.408520205816
+text variants: next largest |index| max: 1.504827880859
+text variants: probability-scale rank 1: 5
+text variants: fact pairs larger with the others present: 21 of 21
+figure fig_media_text: width in: 6.5
+figure fig_media_text: drawn height in: 7.204
+figure fig_media_text: smallest text pt: 7.0
+figure fig_media_triple: width in: 6.5
+figure fig_media_triple: drawn height in: 6.005
+figure fig_media_triple: smallest text pt: 7.0
+image players: segment 1, segment 2, segment 3, segment 4, left cat, segment 6, segment 7, right cat, rest
+image n players: 9
+image share of pixels in 'rest': 0.055864448052
+image blur sigma px: 11.2
+image size (h x w): 224 x 440
+image yes: output: log-odds of class 'yes'
+image yes: coalitions evaluated: 512
+image yes: model calls: 66
+image yes: verdict: No warning: all 512 coalitions were evaluated, so the values are exact up to rounding.
+image yes: prediction: 9.627334014712
+image yes: reference: 0.814447256047
+image yes: value left cat: 3.715356655626
+image yes: value right cat: 5.611216437051
+image yes: alone left cat: 6.222607370185
+image yes: alone right cat: 6.300149461362
+image yes: pair absent: -4.721294970669
+image yes: pair present: -3.978046520025
+image yes: pair index: -5.318357459778
+image yes: pair rank (by |index|): 1
+image yes: next largest |pair index|: 1.583489602199
+image yes: number of pairs: 36
+image yes: cell others absent: neither: 0.814447256047
+image yes: cell others present: neither: 1.762558587066
+image yes: cell others absent: only left cat: 7.037054626232
+image yes: cell others present: only left cat: 5.823606104244
+image yes: cell others absent: only right cat: 7.114596717408
+image yes: cell others present: only right cat: 9.544333017559
+image yes: cell others absent: both: 8.615909116925
+image yes: cell others present: both: 9.627334014712
+image yes: coalitions without either cat: 128
+image yes: of these, log-odds > 0: 86
+image yes: probability prediction: 0.999934101832
+image yes: probability reference: 0.693056377077
+image yes: probability pair absent: -0.305434362772
+image yes: probability pair present: -0.143516276433
+image yes: probability pair index: -0.300329071942
+image yes: probability pair rank: 1
+image yes: probability value left cat: 0.16965727001
+image yes: probability value right cat: 0.170694916095
+image count: output: log-odds of class '2'
+image count: coalitions evaluated: 512
+image count: model calls: 66
+image count: verdict: No warning: all 512 coalitions were evaluated, so the values are exact up to rounding.
+image count: prediction: 10.143592561401
+image count: reference: 2.543297162303
+image count: value left cat: 7.402027837184
+image count: value right cat: 1.956686256401
+image count: alone left cat: 2.121804538985
+image count: alone right cat: -4.789604715418
+image count: pair absent: 10.836373421614
+image count: pair present: 19.252871985656
+image count: pair index: 15.645421325994
+image count: pair rank (by |index|): 1
+image count: next largest |pair index|: 4.760557274021
+image count: number of pairs: 36
+image count: cell others absent: neither: 2.543297162303
+image count: cell others present: neither: 6.35242050583
+image count: cell others absent: only left cat: 4.665101701288
+image count: cell others present: only left cat: 5.716305747784
+image count: cell others absent: only right cat: -2.246307553115
+image count: cell others present: only right cat: -8.473164666209
+image count: cell others absent: both: 10.711870407484
+image count: cell others present: both: 10.143592561401
+image count: coalitions without either cat: 128
+image count: of these, log-odds > 0: 69
+image count: probability prediction: 0.999960674283
+image count: probability reference: 0.927121919478
+image count: probability pair absent: 0.840761610831
+image count: probability pair present: 1.001293271066
+image count: probability pair index: 0.963062141464
+image count: probability pair rank: 1
+image count: probability value left cat: 0.443625011588
+image count: probability value right cat: -0.084472855247
+image count: effect of the right cat, others present, left cat blurred: -14.825585172039
+image count: effect of the right cat, others present, left cat shown: 4.427286813617
+image count: effect of the right cat, others absent, left cat blurred: -4.789604715418
+image count: effect of the right cat, others absent, left cat shown: 6.046768706196
+image robustness grey removal, yes: n players / coalitions: 9 / 512
+image robustness grey removal, yes: pair absent / present / index: -19.1291 / -3.9544 / -10.7104
+image robustness grey removal, yes: pair rank of: 1 of 36
+image robustness grey removal, count: n players / coalitions: 9 / 512
+image robustness grey removal, count: pair absent / present / index: +22.6617 / +13.3442 / +20.8150
+image robustness grey removal, count: pair rank of: 1 of 36
+image robustness chair photo, blur, yes: n players / coalitions: 9 / 512
+image robustness chair photo, blur, yes: pair absent / present / index: -4.0075 / -7.9150 / -6.5964
+image robustness chair photo, blur, yes: pair rank of: 1 of 36
+image robustness chair photo, blur, count: n players / coalitions: 9 / 512
+image robustness chair photo, blur, count: pair absent / present / index: +20.5048 / +24.9114 / +22.3780
+image robustness chair photo, blur, count: pair rank of: 1 of 36
+image robustness chair photo, grey, yes: n players / coalitions: 9 / 512
+image robustness chair photo, grey, yes: pair absent / present / index: -10.8458 / -8.9547 / -9.3520
+image robustness chair photo, grey, yes: pair rank of: 1 of 36
+image robustness chair photo, grey, count: n players / coalitions: 9 / 512
+image robustness chair photo, grey, count: pair absent / present / index: +10.8394 / +24.0065 / +18.6497
+image robustness chair photo, grey, count: pair rank of: 1 of 36
+image robustness two dogs, blur, yes: n players / coalitions: 8 / 256
+image robustness two dogs, blur, yes: pair absent / present / index: -3.4073 / -5.3078 / -3.8333
+image robustness two dogs, blur, yes: pair rank of: 1 of 28
+image robustness two dogs, blur, count: n players / coalitions: 8 / 256
+image robustness two dogs, blur, count: pair absent / present / index: +26.6561 / +3.7113 / +15.3753
+image robustness two dogs, blur, count: pair rank of: 1 of 28
+image qwen main_blur_count: output: log-odds of class '2'
+image qwen main_blur_count: prediction / reference: +4.1647 / -1.3973
+image qwen main_blur_count: pair absent / present / index: -0.5622 / +6.9297 / +2.5853
+image qwen main_blur_count: pair rank of / next largest: 1 of 36 / 1.4839
+image qwen main_blur_count: cells others present (neither, only left cat, only right cat, both): +0.8163, +1.4734, -3.4220, +4.1647
+image qwen main_blur_yes: output: log-odds of class 'Yes'
+image qwen main_blur_yes: prediction / reference: -0.2729 / -6.9324
+image qwen main_blur_yes: pair absent / present / index: -4.2957 / +2.1405 / -0.4870
+image qwen main_blur_yes: pair rank of / next largest: 28 of 36 / 1.0207
+image qwen main_blur_yes: cells others present (neither, only left cat, only right cat, both): -3.2458, -2.3897, -3.2695, -0.2729
+image qwen main_grey_count: output: log-odds of class '2'
+image qwen main_grey_count: prediction / reference: +4.1647 / -5.2229
+image qwen main_grey_count: pair absent / present / index: +6.4277 / +6.0295 / +5.5485
+image qwen main_grey_count: pair rank of / next largest: 1 of 36 / 1.9458
+image qwen main_grey_count: cells others present (neither, only left cat, only right cat, both): +1.7801, +1.8457, -1.9305, +4.1647
+image qwen main_grey_yes: output: log-odds of class 'Yes'
+image qwen main_grey_yes: prediction / reference: -0.2729 / -5.3478
+image qwen main_grey_yes: pair absent / present / index: -3.6787 / +0.9783 / -0.9318
+image qwen main_grey_yes: pair rank of / next largest: 1 of 36 / 0.9115
+image qwen main_grey_yes: cells others present (neither, only left cat, only right cat, both): -4.7960, -2.2505, -3.7967, -0.2729
+image qwen chair_blur_count: output: log-odds of class '2'
+image qwen chair_blur_count: prediction / reference: +2.4034 / -2.3800
+image qwen chair_blur_count: pair absent / present / index: +5.8787 / +5.0410 / +5.3424
+image qwen chair_blur_count: pair rank of / next largest: 1 of 36 / 1.1661
+image qwen chair_blur_count: cells others present (neither, only black cat, only tabby cat, both): -2.3644, -2.2987, -2.7033, +2.4034
+image qwen chair_blur_yes: output: log-odds of class 'Yes'
+image qwen chair_blur_yes: prediction / reference: -0.2696 / -1.7986
+image qwen chair_blur_yes: pair absent / present / index: +4.4248 / +0.9354 / +1.5550
+image qwen chair_blur_yes: pair rank of / next largest: 1 of 36 / 1.3752
+image qwen chair_blur_yes: cells others present (neither, only black cat, only tabby cat, both): -1.0027, -0.1804, -2.0273, -0.2696
+image qwen main_blur_yesany: output: log-odds of class 'yes|Yes| yes| Yes'
+image qwen main_blur_yesany: prediction / reference: +3.1614 / -2.3066
+image qwen main_blur_yesany: pair absent / present / index: -3.1815 / -0.3680 / -1.8151
+image qwen main_blur_yesany: pair rank of / next largest: 1 of 36 / 0.4493
+image qwen main_blur_yesany: cells others present (neither, only left cat, only right cat, both): -0.2252, +1.7034, +1.6008, +3.1614
+image qwen main_grey_yesany: output: log-odds of class 'yes|Yes| yes| Yes'
+image qwen main_grey_yesany: prediction / reference: +3.1614 / -5.2914
+image qwen main_grey_yesany: pair absent / present / index: -6.8806 / -1.1838 / -3.6359
+image qwen main_grey_yesany: pair rank of / next largest: 1 of 36 / 1.7694
+image qwen main_grey_yesany: cells others present (neither, only left cat, only right cat, both): -0.5540, +2.1211, +1.6700, +3.1614
+image qwen chair_blur_yesany: output: log-odds of class 'yes|Yes| yes| Yes'
+image qwen chair_blur_yesany: prediction / reference: +2.4062 / -1.0291
+image qwen chair_blur_yesany: pair absent / present / index: +3.3406 / +0.2130 / +0.3521
+image qwen chair_blur_yesany: pair rank of / next largest: 7 of 36 / 1.6449
+image qwen chair_blur_yesany: cells others present (neither, only black cat, only tabby cat, both): +0.9017, +1.6720, +1.4230, +2.4062
+image qwen main_blur_count: coalitions without either cat: 128
+image qwen main_blur_count: of these, greedy first token '2': 73
+image qwen main_blur_count: of these, log-odds > 0: 47
+figure fig_media_image: width in: 6.5
+figure fig_media_image: drawn height in: 5.666
+figure fig_media_image: smallest text pt: 7.0
+text pair sister x employers, only cities present: 1.366143226624
+text full text without the sister sentence: 0.983050346375
+text variant main: sister above every distractor: False
+text variant main: full text without the sister sentence: 0.983050346375
+text variant rename1: sister above every distractor: True
+text variant rename1: full text without the sister sentence: 1.86748790741
+text variant rename2: sister above every distractor: True
+text variant rename2: full text without the sister sentence: 0.606398582458
+text variant rename3: sister above every distractor: True
+text variant rename3: full text without the sister sentence: 1.694096565247
+text variant reorder: sister above every distractor: True
+text variant reorder: full text without the sister sentence: 0.135822296143
+text variant placeholder: sister above every distractor: False
+text variant placeholder: full text without the sister sentence: 0.911619186401
+text variant swap_options: sister above every distractor: True
+text variant swap_options: full text without the sister sentence: 0.999939918518
+text full text scored alone minus prediction: -9.536743e-06
+SmolLM3-3B: value sister: 0.98793738087
+SmolLM3-3B: largest |value| of a distractor: 0.676704948573
+SmolLM3-3B: triple index: 4.26584020853
+SmolLM3-3B: triple rank / next: 1 / 1.1887
+SmolLM3-3B: probability-scale triple index: -0.016530968826
+SmolLM3-3B: probability-scale triple rank: 23
+SmolLM3-3B: full text, log-odds: 8.267358779907
+SmolLM3-3B: full text, probability: 0.999743303347
+image grey yes: coalitions without either cat, log-odds > 0: 84 of 128
+image grey yes: both cats grey, other players present: 1.101243710204
+image grey count: coalitions without either cat, log-odds > 0: 32 of 128
+image grey count: both cats grey, other players present: 7.492609244144
+image full image scored alone, check 1: difference: -2.7e-05
+image full image scored alone, check 2: difference: +2.0e-05
+image qwen main_blur_yes: of the cat-free coalitions, greedy first token yes (any case): 20
+image qwen table_main_blur_yes.csv: both cats blurred, others present: greedy first token: ' no'
+image qwen table_main_blur_count.csv: both cats blurred, others present: greedy first token: '2'
+image SLIC-12 hybrid yes: method / coalitions: hybrid / 412
+image SLIC-12 hybrid yes: verdict: WARNING: interactions of 5 or more features detected; the values are approximate.
+image SLIC-12 hybrid count: method / coalitions: hybrid / 412
+image SLIC-12 hybrid count: verdict: WARNING: interactions of 5 or more features detected; the values are approximate.
+hub Qwen/Qwen3.5-4B: created: 2026-02-27 14:45:03+00:00
+hub Qwen/Qwen3.5-4B: license: apache-2.0
+hub Qwen/Qwen3.5-4B: parameters in the safetensors: 4659865088
+shapcub version: 0.2.0

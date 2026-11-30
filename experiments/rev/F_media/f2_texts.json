@@ -1,0 +1,81 @@
+{
+  "_note": "F2 texts, written by the authors. Players are the 16 sentences in the order given; an absent sentence is deleted; sentences are joined by one space. Output: log p(answer reply) - log p(rival reply), each reply scored token by token after the prompt (as in Section 8). The 'answer' is the reply that the text supports logically; it is fixed here, not chosen from the model's output. Instruction template, chat template and thinking mode as in the article's text example (f2_games.chat_template with enable_thinking=False, FIXED_DATE).",
+  "instruction": "Use the notes to answer the question.\n\nQuestion: {question}\n\nNotes: {text}",
+  "texts": {
+    "T1_chain": {
+      "kind": "three-fact chain (the Section 8 notes, extended by eight distractors written for F2)",
+      "question": "Does Nadia's sister work in Varnholt or in Celdrin?",
+      "answer": "Nadia's sister works in Varnholt",
+      "rival": "Nadia's sister works in Celdrin",
+      "facts": ["sister", "employers", "cities"],
+      "sentences": [
+        ["weather", "The weather was mild all week."],
+        ["sister", "Nadia's cousin is Bren, and Nadia's sister is Liora."],
+        ["post", "The post office moved to a larger building last spring."],
+        ["library", "The town library closes at six on Fridays."],
+        ["river", "The river path is closed for repairs until May."],
+        ["employers", "Liora works for Kestrel Labs, and Bren works for Morrow Foods."],
+        ["bakery", "A new bakery opened near the station."],
+        ["choir", "A choir rehearses in the old hall on Tuesdays."],
+        ["museum", "The museum is free on Sundays."],
+        ["parking", "Parking near the market is free after seven."],
+        ["cities", "Morrow Foods is based in Celdrin, and Kestrel Labs is based in Varnholt."],
+        ["pool", "The swimming pool reopened after new tiles were laid."],
+        ["trains", "Most trains run every twenty minutes."],
+        ["shops", "Most shops close early on public holidays."],
+        ["council", "The town council meets once a month."],
+        ["market", "A farmers' market is held in the square on Saturdays."]
+      ]
+    },
+    "T2_override": {
+      "kind": "a default overridden by a conditional rule and its condition",
+      "question": "Does the ferry to Osterby leave on Thursday or on Friday this week?",
+      "answer": "The ferry to Osterby leaves on Friday",
+      "rival": "The ferry to Osterby leaves on Thursday",
+      "facts": ["schedule", "rule", "closure"],
+      "sentences": [
+        ["cafe", "The cafe on the pier serves soup until noon."],
+        ["tickets", "Tickets can be bought on board or at the kiosk."],
+        ["schedule", "The ferry to Osterby normally leaves on Thursdays."],
+        ["lighthouse", "The lighthouse was painted white last summer."],
+        ["seals", "Seals are often seen near the northern rocks."],
+        ["lindholm", "The ferry to Lindholm leaves every day at nine."],
+        ["master", "The harbour master has worked there for twenty years."],
+        ["rule", "Whenever the harbour is closed, the Osterby ferry leaves one day later."],
+        ["bicycles", "Bicycles travel free on all ferries."],
+        ["island", "The island has one school and two shops."],
+        ["fog", "Fog is common in the early mornings."],
+        ["fishing", "Fishing boats unload their catch at dawn."],
+        ["closure", "This week the harbour is closed on Thursday for dredging."],
+        ["museum", "The museum on the island is closed in winter."],
+        ["pier", "A new pier is planned for next year."],
+        ["visitors", "Most visitors stay for a single night."]
+      ]
+    },
+    "T3_majority": {
+      "kind": "a majority over sixteen one-guest sentences (7 fish, 5 lamb, 4 soup)",
+      "question": "Did more of the guests order the fish or the lamb?",
+      "answer": "More of the guests ordered the fish",
+      "rival": "More of the guests ordered the lamb",
+      "facts": [],
+      "sentences": [
+        ["Ana", "Ana ordered the fish."],
+        ["Ben", "Ben ordered the lamb."],
+        ["Carla", "Carla ordered the soup."],
+        ["Dev", "Dev ordered the fish."],
+        ["Elif", "Elif ordered the fish."],
+        ["Femi", "Femi ordered the lamb."],
+        ["Greta", "Greta ordered the fish."],
+        ["Hugo", "Hugo ordered the soup."],
+        ["Ines", "Ines ordered the lamb."],
+        ["Jonas", "Jonas ordered the fish."],
+        ["Kira", "Kira ordered the lamb."],
+        ["Luca", "Luca ordered the soup."],
+        ["Maya", "Maya ordered the fish."],
+        ["Nils", "Nils ordered the lamb."],
+        ["Olga", "Olga ordered the fish."],
+        ["Pavel", "Pavel ordered the soup."]
+      ]
+    }
+  }
+}

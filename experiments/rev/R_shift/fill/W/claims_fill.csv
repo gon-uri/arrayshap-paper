@@ -1,0 +1,65 @@
+where,claim,raw,shifted,source
+article,error >= |gap|/sqrt(n): explanations outside the class whose error lies below the bound (stored gap),0 of 3914,608 of 3914,per_class.csv
+article,"same, bound from the library's recomputed gap (W's convention)",11 of 3910,595 of 3910,per_class.csv
+article,"  same (stored gap), below the bound by more than rounding (1e-9 relative + 1e-12)",0 of 3914,561 of 3914,per_class.csv
+article,  library gap above rounding (|gap|/G > 1): explanations below the bound,0 of 3646,561 of 3646,per_class.csv
+article,"median error / (|gap|/sqrt n) per class, library gap (range over 12 classes)",1.16 to 5.53,0.58 to 5.39,per_class.csv
+article,"median error / (|gap|/sqrt n) per class, STORED gap (range)",1.16 to 5.35,0.58 to 5.26,per_class.csv
+article,  E2 rf: median err/bound (stored gap); median share of raw sq. error removed,5.35,5.26; share 0.03,per_class.csv
+article,  E2 xgb6: median err/bound (stored gap); median share of raw sq. error removed,4.75,4.64; share 0.04,per_class.csv
+article,  E3 knn: median err/bound (stored gap); median share of raw sq. error removed,3.18,3.02; share 0.10,per_class.csv
+article,  E3 mlp: median err/bound (stored gap); median share of raw sq. error removed,3.75,3.61; share 0.07,per_class.csv
+article,  E3 svm: median err/bound (stored gap); median share of raw sq. error removed,3.73,3.59; share 0.07,per_class.csv
+article,  F f1_image: median err/bound (stored gap); median share of raw sq. error removed,1.16,0.58; share 0.75,per_class.csv
+article,  F f1_text: median err/bound (stored gap); median share of raw sq. error removed,3.01,2.83; share 0.12,per_class.csv
+article,  J J_amplitude: median err/bound (stored gap); median share of raw sq. error removed,5.06,4.96; share 0.04,per_class.csv
+article,  J J_order: median err/bound (stored gap); median share of raw sq. error removed,3.35,3.20; share 0.09,per_class.csv
+article,  J J_signs: median err/bound (stored gap); median share of raw sq. error removed,4.94,4.83; share 0.04,per_class.csv
+article,  J J_sparsity: median err/bound (stored gap); median share of raw sq. error removed,3.84,3.71; share 0.07,per_class.csv
+article,  J J_threshold: median err/bound (stored gap); median share of raw sq. error removed,1.47,1.07; share 0.47,per_class.csv
+online appendix,"controlled: outside, error <= 1% (warned/all); > 1% (warned/all)","1,130/1,130; 1,950/1,950","1,165/1,165; 1,915/1,915",buckets.csv
+online appendix,"black box: outside, error <= 1% (warned/all); > 1% (warned/all)",207/207; 153/153,210/210; 150/150,buckets.csv
+online appendix,"trees: outside, error <= 1% (warned/all); > 1% (warned/all)",420/420; 0/0,420/420; 0/0,buckets.csv
+online appendix,"text, image: outside, error <= 1% (warned/all); > 1% (warned/all)",0/0; 60/60,0/0; 60/60,buckets.csv
+online appendix,"controlled, outside, error <= 1%: exact to nmse <= 1e-20",300,300,buckets.csv
+online appendix,trees outside: largest relative error,0.84%,0.83%,buckets.csv
+online appendix,controlled games with s < 10: count; largest relative error,36; 4.5e-14,36; 4.4e-14,buckets.csv
+online appendix,"Spearman rho(s, nmse) pooled per class, range over the 11 classes without text",0.55 to 0.96,0.37 to 0.96,per_class.csv
+online appendix,"  same, without text AND images (10 classes; images reported separately)",0.55 to 0.96,0.54 to 0.96,per_class.csv
+online appendix,"  E2 rf: rho(s,nmse) [95% CI]","0.55 [0.43, 0.65]","0.54 [0.42, 0.64]",per_class.csv
+online appendix,"  E2 xgb6: rho(s,nmse) [95% CI]","0.66 [0.56, 0.73]","0.65 [0.55, 0.72]",per_class.csv
+online appendix,"  E3 knn: rho(s,nmse) [95% CI]","0.61 [0.46, 0.72]","0.56 [0.41, 0.68]",per_class.csv
+online appendix,"  E3 mlp: rho(s,nmse) [95% CI]","0.72 [0.62, 0.79]","0.70 [0.60, 0.77]",per_class.csv
+online appendix,"  E3 svm: rho(s,nmse) [95% CI]","0.78 [0.69, 0.85]","0.72 [0.60, 0.80]",per_class.csv
+online appendix,"  F f1_image: rho(s,nmse) [95% CI]","0.85 [0.68, 0.94]","0.37 [-0.04, 0.67]",per_class.csv
+online appendix,"  F f1_text: rho(s,nmse) [95% CI]","0.29 [-0.06, 0.61]","0.06 [-0.29, 0.41]",per_class.csv
+online appendix,"  J J_amplitude: rho(s,nmse) [95% CI]","0.96 [0.95, 0.97]","0.96 [0.95, 0.97]",per_class.csv
+online appendix,"  J J_order: rho(s,nmse) [95% CI]","0.85 [0.84, 0.87]","0.83 [0.81, 0.85]",per_class.csv
+online appendix,"  J J_signs: rho(s,nmse) [95% CI]","0.70 [0.62, 0.75]","0.67 [0.58, 0.73]",per_class.csv
+online appendix,"  J J_sparsity: rho(s,nmse) [95% CI]","0.62 [0.57, 0.66]","0.59 [0.54, 0.63]",per_class.csv
+online appendix,"  J J_threshold: rho(s,nmse) [95% CI]","0.79 [0.75, 0.82]","0.57 [0.51, 0.63]",per_class.csv
+online appendix,"rho(s, nmse) within one data set and model (E2, E3 outside the class), range",0.05 to 0.93,0.01 to 0.93,per_setting.csv
+online appendix,"  same, median",0.56,0.56,per_setting.csv
+online appendix,"  same, E2: range; median",0.10 to 0.78; 0.58,0.08 to 0.79; 0.57,per_setting.csv
+online appendix,"  same, E3: range; median",0.05 to 0.93; 0.48,0.01 to 0.93; 0.42,per_setting.csv
+online appendix,"rank correlation of the bound with the error within one data set and model, library gap (range)",0.32 to 0.95,0.19 to 0.94,per_setting.csv
+online appendix,"  same, stored gap (range)",0.32 to 0.98,0.19 to 0.94,per_setting.csv
+online appendix,"  same, E2: range; median (library gap)",0.39 to 0.95; 0.70,0.36 to 0.94; 0.70,per_setting.csv
+online appendix,"  same, E3: range; median (library gap)",0.32 to 0.88; 0.66,0.19 to 0.70; 0.50,per_setting.csv
+online appendix,"  same, E2 and E3 together: median (library gap)",0.67,0.60,per_setting.csv
+online appendix,"  largest falls of rho(s,nmse) within a setting: E3 breast_cancer knn",0.47,0.06,per_setting.csv
+online appendix,"  largest falls of rho(s,nmse) within a setting: E3 breast_cancer mlp",0.28,0.13,per_setting.csv
+online appendix,"  largest falls of rho(s,nmse) within a setting: E2 nhanesi xgb6",0.18,0.11,per_setting.csv
+online appendix,"rank correlation of the bound with the error pooled per class, library gap (range)",0.22 to 0.97,0.15 to 0.94,per_class.csv
+online appendix,"  E2 rf: rho(bound, error) pooled (library gap; stored gap)",0.79; 0.79,0.77; 0.77,per_class.csv
+online appendix,"  E2 xgb6: rho(bound, error) pooled (library gap; stored gap)",0.82; 0.83,0.81; 0.81,per_class.csv
+online appendix,"  E3 knn: rho(bound, error) pooled (library gap; stored gap)",0.78; 0.78,0.67; 0.67,per_class.csv
+online appendix,"  E3 mlp: rho(bound, error) pooled (library gap; stored gap)",0.74; 0.74,0.69; 0.69,per_class.csv
+online appendix,"  E3 svm: rho(bound, error) pooled (library gap; stored gap)",0.69; 0.69,0.59; 0.59,per_class.csv
+online appendix,"  F f1_image: rho(bound, error) pooled (library gap; stored gap)",0.94; 0.94,0.31; 0.31,per_class.csv
+online appendix,"  F f1_text: rho(bound, error) pooled (library gap; stored gap)",0.66; 0.66,0.15; 0.15,per_class.csv
+online appendix,"  J J_amplitude: rho(bound, error) pooled (library gap; stored gap)",0.95; 0.95,0.94; 0.94,per_class.csv
+online appendix,"  J J_order: rho(bound, error) pooled (library gap; stored gap)",0.94; 0.94,0.92; 0.92,per_class.csv
+online appendix,"  J J_signs: rho(bound, error) pooled (library gap; stored gap)",0.22; 0.22,0.16; 0.16,per_class.csv
+online appendix,"  J J_sparsity: rho(bound, error) pooled (library gap; stored gap)",0.78; 0.78,0.70; 0.70,per_class.csv
+online appendix,"  J J_threshold: rho(bound, error) pooled (library gap; stored gap)",0.97; 0.97,0.76; 0.76,per_class.csv

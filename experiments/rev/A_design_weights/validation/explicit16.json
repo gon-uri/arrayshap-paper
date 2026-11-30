@@ -1,0 +1,81 @@
+{
+ "part": "explicit16",
+ "passed": true,
+ "seconds": 5.4,
+ "n_comparisons": 8,
+ "records": [
+  {
+   "n": 16,
+   "order": 3,
+   "terms": "odd",
+   "gamma": "exact",
+   "rel": 1.3826777560736895e-14,
+   "tol": 1e-12,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "order": 3,
+   "terms": "all",
+   "gamma": "exact",
+   "rel": 1.3742198868211111e-14,
+   "tol": 1e-12,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "order": 3,
+   "terms": "odd",
+   "gamma": "shapiq",
+   "rel": 1.3826777560736895e-14,
+   "tol": 1e-11,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "order": 3,
+   "terms": "all",
+   "gamma": "shapiq",
+   "rel": 1.3742198868211111e-14,
+   "tol": 1e-11,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "order": 5,
+   "terms": "odd",
+   "gamma": "exact",
+   "rel": 8.222764796211277e-14,
+   "tol": 1e-12,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "order": 5,
+   "terms": "all",
+   "gamma": "exact",
+   "rel": 8.12844982872366e-14,
+   "tol": 1e-12,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "order": 5,
+   "terms": "odd",
+   "gamma": "shapiq",
+   "rel": 1.4932125238356753e-12,
+   "tol": 1e-11,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "order": 5,
+   "terms": "all",
+   "gamma": "shapiq",
+   "rel": 1.0197738916898061e-12,
+   "tol": 1e-11,
+   "ok": true
+  }
+ ],
+ "date": "2026-11-14 02:13"
+}

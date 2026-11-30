@@ -1,0 +1,46 @@
+family,instance,estimator,seed,top3_overlap,top_player_same,spearman,sign_agreement,nmse
+f2_image,0,hybrid (shifted),0,3,True,0.976470588235294,1.0,0.024860099377657534
+f2_image,0,best baseline (shifted): RegressionMSR,0,3,True,0.9647058823529412,1.0,0.02076083165239732
+f2_image,0,best baseline (shifted): RegressionMSR,1000,3,True,0.961764705882353,1.0,0.02789343459461935
+f2_image,0,best baseline (shifted): RegressionMSR,2000,3,True,0.976470588235294,1.0,0.011049080388258956
+f2_image,0,library adjusted values,0,3,True,0.976470588235294,1.0,0.0248600993776575
+f2_image,1,hybrid (shifted),1,3,True,0.9735294117647059,1.0,0.0035347317273422317
+f2_image,1,best baseline (shifted): RegressionMSR,1,3,True,0.9058823529411765,1.0,0.008699557740420857
+f2_image,1,best baseline (shifted): RegressionMSR,1001,3,True,0.9382352941176471,1.0,0.006892891173783521
+f2_image,1,best baseline (shifted): RegressionMSR,2001,3,True,0.9382352941176471,1.0,0.008520889208612777
+f2_image,1,library adjusted values,1,3,True,0.9735294117647059,1.0,0.003534731727342206
+f2_image,2,hybrid (shifted),2,3,True,0.9676470588235294,1.0,0.0008480863629532058
+f2_image,2,best baseline (shifted): RegressionMSR,1002,3,True,0.8529411764705882,1.0,0.004797440459507469
+f2_image,2,best baseline (shifted): RegressionMSR,2,3,True,0.911764705882353,1.0,0.002733357987742936
+f2_image,2,best baseline (shifted): RegressionMSR,2002,2,True,0.9470588235294116,1.0,0.004359999261278788
+f2_image,2,library adjusted values,2,3,True,0.9676470588235294,1.0,0.0008480863629532052
+f2_image,3,hybrid (shifted),3,3,True,0.9941176470588234,1.0,0.0022359688244261186
+f2_image,3,best baseline (shifted): RegressionMSR,1003,3,True,0.9794117647058824,1.0,0.007690051211913323
+f2_image,3,best baseline (shifted): RegressionMSR,2003,3,True,0.9735294117647059,1.0,0.007914970586341614
+f2_image,3,best baseline (shifted): RegressionMSR,3,3,True,0.9647058823529412,1.0,0.005724336324844039
+f2_image,3,library adjusted values,3,3,True,0.9941176470588234,1.0,0.0022359688244261316
+f2_image,4,hybrid (shifted),4,3,True,0.9647058823529412,1.0,0.030857721814375946
+f2_image,4,best baseline (shifted): RegressionMSR,1004,3,True,0.9794117647058824,1.0,0.014620408538103112
+f2_image,4,best baseline (shifted): RegressionMSR,2004,3,True,0.976470588235294,1.0,0.02480711893229441
+f2_image,4,best baseline (shifted): RegressionMSR,4,3,True,0.9235294117647058,1.0,0.02553403554038842
+f2_image,4,library adjusted values,4,3,True,0.9647058823529412,1.0,0.030857721814376026
+f2_image,5,hybrid (shifted),5,3,True,0.9352941176470588,1.0,0.006618267630305309
+f2_image,5,best baseline (shifted): RegressionMSR,1005,2,True,0.9647058823529412,1.0,0.009294410666333165
+f2_image,5,best baseline (shifted): RegressionMSR,2005,2,True,0.9676470588235294,1.0,0.009308788449168947
+f2_image,5,best baseline (shifted): RegressionMSR,5,3,True,0.9205882352941176,1.0,0.009902622913363706
+f2_image,5,library adjusted values,5,3,True,0.9352941176470588,1.0,0.006618267630305303
+f2_text,0,hybrid (shifted),0,3,True,0.976470588235294,1.0,0.0009347403441429574
+f2_text,0,best baseline (shifted): RegressionMSR,0,3,True,0.9941176470588234,1.0,0.0019183955830417891
+f2_text,0,best baseline (shifted): RegressionMSR,1000,3,True,0.9705882352941176,1.0,0.000618268692452426
+f2_text,0,best baseline (shifted): RegressionMSR,2000,3,True,0.9588235294117649,1.0,0.0013480855203593615
+f2_text,0,library adjusted values,0,3,True,0.976470588235294,1.0,0.0009347403441429574
+f2_text,1,hybrid (shifted),1,3,True,0.9735294117647059,1.0,0.00098497242351937
+f2_text,1,best baseline (shifted): RegressionMSR,1,3,True,0.9705882352941176,1.0,0.0008524465760553013
+f2_text,1,best baseline (shifted): RegressionMSR,1001,3,True,0.976470588235294,1.0,0.0007610374484966023
+f2_text,1,best baseline (shifted): RegressionMSR,2001,3,True,0.9441176470588234,1.0,0.000674740430045919
+f2_text,1,library adjusted values,1,3,True,0.9735294117647059,1.0,0.00098497242351937
+f2_text,2,hybrid (shifted),2,3,False,0.9911764705882352,1.0,0.0023470652814193632
+f2_text,2,best baseline (shifted): RegressionMSR,1002,2,False,0.976470588235294,1.0,0.03217412797758657
+f2_text,2,best baseline (shifted): RegressionMSR,2,2,True,0.9705882352941176,1.0,0.03242304837596784
+f2_text,2,best baseline (shifted): RegressionMSR,2002,2,True,0.9705882352941176,1.0,0.027761306653538105
+f2_text,2,library adjusted values,2,3,False,0.9911764705882352,1.0,0.0023470652814193632

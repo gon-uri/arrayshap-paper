@@ -1,0 +1,62 @@
+panel,dataset,n,model,baseline,median_log10_ratio,ci_lo,ci_hi,won,explanations,text,kind,verdict
+(a),bike_sharing,12,xgb2,PermutationAntithetic,0.0,0.0,0.0,0,30,exact,both exact,
+(a),forest_fires,13,xgb2,PermutationAntithetic,0.0,0.0,0.0,0,30,exact,both exact,
+(a),adult_census,14,xgb2,PermutationAntithetic,0.0,0.0,0.0,0,30,exact,both exact,
+(a),real_estate,15,xgb2,PermutationAntithetic,0.0,0.0,0.0,0,30,exact,both exact,
+(a),breast_cancer,30,xgb2,PermutationAntithetic,0.0,0.0,0.0,0,30,exact,both exact,
+(a),nhanesi,79,xgb2,kADDSHAP-2-unpaired,0.0,0.0,0.0,0,30,exact,both exact,
+(a),communities_and_crime,101,xgb2,kADDSHAP-2-unpaired,0.0,0.0,0.0,0,30,exact,both exact,
+(a),bike_sharing,12,xgb3,kADDSHAP-3,0.0,0.0,0.0,0,30,exact,both exact,
+(a),forest_fires,13,xgb3,kADDSHAP-3,0.0,0.0,0.0,0,30,exact,both exact,
+(a),adult_census,14,xgb3,kADDSHAP-3,0.0,0.0,0.0,0,30,exact,both exact,
+(a),real_estate,15,xgb3,kADDSHAP-3,0.0,0.0,0.0,0,30,exact,both exact,
+(a),breast_cancer,30,xgb3,kADDSHAP-3,0.0,0.0,0.0,0,30,exact,both exact,
+(a),nhanesi,79,xgb3,OddSHAP,0.0,0.0,0.0,6,30,exact 24/30,both exact,
+(a),communities_and_crime,101,xgb3,kADDSHAP-3,0.0,0.0,0.0,0,30,exact,both exact,
+(a),bike_sharing,12,xgb4,kADDSHAP-3,0.0,0.0,0.0,0,30,exact,both exact,
+(a),forest_fires,13,xgb4,kADDSHAP-3,0.0,0.0,0.0,0,30,exact,both exact,
+(a),adult_census,14,xgb4,kADDSHAP-3,0.0,0.0,0.0,0,30,exact,both exact,
+(a),real_estate,15,xgb4,kADDSHAP-3,0.0,0.0,0.0,0,30,exact,both exact,
+(a),breast_cancer,30,xgb4,kADDSHAP-3,0.0,0.0,0.0,0,30,exact,both exact,
+(a),nhanesi,79,xgb4,kADDSHAP-3,0.0,0.0,0.0,0,30,exact,both exact,
+(a),communities_and_crime,101,xgb4,kADDSHAP-3,0.0,0.0,0.0,0,30,exact,both exact,
+(a),bike_sharing,12,xgb6,kADDSHAP-3,1.6939,1.485,1.8116,30,30,49,outside the class,better
+(a),forest_fires,13,xgb6,kADDSHAP-3,1.6873,1.3363,1.9217,30,30,49,outside the class,better
+(a),adult_census,14,xgb6,kADDSHAP-3,1.3811,1.3168,1.6692,30,30,24,outside the class,better
+(a),real_estate,15,xgb6,kADDSHAP-3,1.4503,1.1246,1.6881,30,30,28,outside the class,better
+(a),breast_cancer,30,xgb6,OddSHAP-eta5,1.8429,1.0417,2.4516,26,30,70,outside the class,better
+(a),nhanesi,79,xgb6,OddSHAP,9.2893,8.6348,9.6651,29,30,>=10^9 21/30,outside the class,better
+(a),communities_and_crime,101,xgb6,OddSHAP,2.8363,2.6786,3.1191,30,30,686,outside the class,better
+(a),bike_sharing,12,rf,kADDSHAP-3,1.4942,1.3782,1.6553,30,30,31,outside the class,better
+(a),forest_fires,13,rf,kADDSHAP-3,1.5055,1.3165,1.6411,30,30,32,outside the class,better
+(a),adult_census,14,rf,kADDSHAP-3,1.4008,1.2229,1.5566,30,30,25,outside the class,better
+(a),real_estate,15,rf,kADDSHAP-3,1.4689,1.3066,1.7064,30,30,29,outside the class,better
+(a),breast_cancer,30,rf,OddSHAP-eta5,2.6191,2.3652,3.0334,30,30,420,outside the class,better
+(a),nhanesi,79,rf,OddSHAP,1.6694,1.0083,2.5106,30,30,47,outside the class,better
+(a),communities_and_crime,101,rf,OddSHAP,2.0417,1.7382,2.1595,30,30,110,outside the class,better
+(b),bike_sharing,12,poly2,PermutationAntithetic,0.0,0.0,0.0,0,30,exact,both exact,
+(b),adult_census,14,poly2,PermutationAntithetic,0.0,0.0,0.0,0,30,exact,both exact,
+(b),real_estate,15,poly2,PermutationAntithetic,0.0,0.0,0.0,0,30,exact,both exact,
+(b),breast_cancer,16,poly2,PermutationAntithetic,0.0,0.0,0.0,0,30,exact,both exact,
+(b),bike_sharing,12,poly3,kADDSHAP-3,0.0,0.0,0.0,0,30,exact,both exact,
+(b),adult_census,14,poly3,kADDSHAP-3,0.0,0.0,0.0,0,30,exact,both exact,
+(b),real_estate,15,poly3,kADDSHAP-3,0.0,0.0,0.0,0,30,exact,both exact,
+(b),breast_cancer,16,poly3,kADDSHAP-3,0.0,0.0,0.0,0,30,exact,both exact,
+(b),bike_sharing,12,svm,kADDSHAP-3,1.6395,1.5941,1.8158,30,30,44,outside the class,better
+(b),adult_census,14,svm,kADDSHAP-3,1.6363,1.5695,1.7486,30,30,43,outside the class,better
+(b),real_estate,15,svm,kADDSHAP-3,1.8507,1.6343,2.0105,30,30,71,outside the class,better
+(b),breast_cancer,16,svm,kADDSHAP-3,2.9032,2.7897,3.0449,30,30,800,outside the class,better
+(b),bike_sharing,12,knn,OddSHAP-eta5,0.8846,0.73,0.991,30,30,7.7,outside the class,better
+(b),adult_census,14,knn,OddSHAP-eta5,0.8432,0.8014,0.9683,30,30,7.0,outside the class,better
+(b),real_estate,15,knn,OddSHAP-eta5,0.684,0.5555,0.8114,30,30,4.8,outside the class,better
+(b),breast_cancer,16,knn,OddSHAP,0.5617,0.4703,0.687,30,30,3.6,outside the class,better
+(b),bike_sharing,12,mlp,OddSHAP-eta5,1.1521,1.074,1.2226,30,30,14,outside the class,better
+(b),adult_census,14,mlp,OddSHAP,0.8185,0.659,0.9591,30,30,6.6,outside the class,better
+(b),real_estate,15,mlp,OddSHAP-eta5,1.1382,0.9243,1.2521,30,30,14,outside the class,better
+(b),breast_cancer,16,mlp,OddSHAP,0.5601,0.4634,0.641,30,30,3.6,outside the class,better
+(c),breast_cancer,30,svm,OddSHAP,3.5124,3.0502,3.6873,30,30,"3,300",outside the class,better
+(c),nhanesi,79,svm,OddSHAP,3.3352,2.7397,3.6109,30,30,"2,200",outside the class,better
+(c),communities_and_crime,101,svm,OddSHAP,2.9409,2.6256,3.3618,30,30,870,outside the class,better
+(c),breast_cancer,30,block_mlp,OddSHAP,1.1374,1.0116,1.2885,30,30,14,outside the class,better
+(c),nhanesi,79,block_mlp,OddSHAP-eta5,0.6336,0.2782,1.1426,22,30,4.3,outside the class,better
+(c),communities_and_crime,101,block_mlp,OddSHAP,0.4454,0.3116,0.5388,26,30,2.8,outside the class,better

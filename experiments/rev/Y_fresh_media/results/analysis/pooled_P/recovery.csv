@@ -1,0 +1,751 @@
+family,instance,estimator,seed,top3_overlap,top_player_same,spearman,sign_agreement,nmse
+f1_image,0,hybrid (shifted),0,3,True,0.9941176470588234,1.0,0.0030213801279032394
+f1_image,0,best baseline (shifted): RegressionMSR,0,2,True,0.961764705882353,1.0,0.00905781000001107
+f1_image,0,best baseline (shifted): RegressionMSR,1000,2,False,0.961764705882353,1.0,0.009365155491006489
+f1_image,0,best baseline (shifted): RegressionMSR,2000,2,True,0.976470588235294,1.0,0.007823281014990172
+f1_image,0,library adjusted values,0,3,True,0.9941176470588234,1.0,0.003021380127903254
+f1_image,1,hybrid (shifted),1,3,True,0.9852941176470588,1.0,0.00637124620114894
+f1_image,1,best baseline (shifted): RegressionMSR,1,3,True,0.9588235294117649,1.0,0.006849760423003356
+f1_image,1,best baseline (shifted): RegressionMSR,1001,3,True,0.976470588235294,1.0,0.004484927836856108
+f1_image,1,best baseline (shifted): RegressionMSR,2001,3,True,0.9794117647058824,1.0,0.00905221728158086
+f1_image,1,library adjusted values,1,3,True,0.9852941176470588,1.0,0.006371246201148909
+f1_image,2,hybrid (shifted),2,3,False,0.9294117647058824,1.0,0.003531638707841115
+f1_image,2,best baseline (shifted): RegressionMSR,1002,3,True,0.9352941176470588,1.0,0.0057936462883881115
+f1_image,2,best baseline (shifted): RegressionMSR,2,3,True,0.9352941176470588,1.0,0.006951696181857699
+f1_image,2,best baseline (shifted): RegressionMSR,2002,3,False,0.9470588235294116,1.0,0.0033405866571980204
+f1_image,2,library adjusted values,2,3,False,0.9294117647058824,1.0,0.003531638707841039
+f1_image,3,hybrid (shifted),3,3,True,0.9676470588235294,1.0,0.009927150189275159
+f1_image,3,best baseline (shifted): RegressionMSR,1003,3,True,0.9235294117647058,1.0,0.01762667238396632
+f1_image,3,best baseline (shifted): RegressionMSR,2003,2,True,0.9676470588235294,1.0,0.013376784302229959
+f1_image,3,best baseline (shifted): RegressionMSR,3,2,True,0.961764705882353,1.0,0.013009877937638494
+f1_image,3,library adjusted values,3,3,True,0.9676470588235294,1.0,0.009927150189275306
+f1_image,4,hybrid (shifted),4,3,True,0.9852941176470588,1.0,0.002201496500717345
+f1_image,4,best baseline (shifted): RegressionMSR,1004,3,True,0.9970588235294118,1.0,0.005276335394608903
+f1_image,4,best baseline (shifted): RegressionMSR,2004,3,True,0.9911764705882352,1.0,0.00643628730427886
+f1_image,4,best baseline (shifted): RegressionMSR,4,3,True,0.9705882352941176,1.0,0.0035665983723309675
+f1_image,4,library adjusted values,4,3,True,0.9852941176470588,1.0,0.0022014965007173697
+f1_image,5,hybrid (shifted),5,3,True,0.9794117647058824,1.0,0.0026698093141256833
+f1_image,5,best baseline (shifted): RegressionMSR,1005,3,True,0.9823529411764707,1.0,0.0028384936941819763
+f1_image,5,best baseline (shifted): RegressionMSR,2005,3,True,0.9911764705882352,1.0,0.0037341968214455496
+f1_image,5,best baseline (shifted): RegressionMSR,5,3,True,0.9676470588235294,1.0,0.004930587881712749
+f1_image,5,library adjusted values,5,3,True,0.9794117647058824,1.0,0.00266980931412573
+f1_image,6,hybrid (shifted),6,2,True,0.9323529411764706,1.0,0.013033438727195562
+f1_image,6,best baseline (shifted): RegressionMSR,1006,2,False,0.8911764705882352,1.0,0.025783891114675904
+f1_image,6,best baseline (shifted): RegressionMSR,2006,2,False,0.9294117647058824,1.0,0.02070986516661727
+f1_image,6,best baseline (shifted): RegressionMSR,6,2,True,0.9411764705882352,1.0,0.008616376179809407
+f1_image,6,library adjusted values,6,2,True,0.9323529411764706,1.0,0.013033438727195633
+f1_image,7,hybrid (shifted),7,3,True,0.9794117647058824,1.0,0.0044477773826793006
+f1_image,7,best baseline (shifted): RegressionMSR,1007,3,True,0.961764705882353,1.0,0.011516647504042767
+f1_image,7,best baseline (shifted): RegressionMSR,2007,3,True,0.976470588235294,1.0,0.01036704749923185
+f1_image,7,best baseline (shifted): RegressionMSR,7,3,True,0.976470588235294,1.0,0.0035911769188233557
+f1_image,7,library adjusted values,7,3,True,0.9794117647058824,1.0,0.004447777382679302
+f1_image,8,hybrid (shifted),8,3,True,0.9823529411764707,1.0,0.00963738606387883
+f1_image,8,best baseline (shifted): RegressionMSR,1008,3,True,0.9970588235294118,1.0,0.0026825955772037655
+f1_image,8,best baseline (shifted): RegressionMSR,2008,3,True,0.9794117647058824,1.0,0.004470836478630656
+f1_image,8,best baseline (shifted): RegressionMSR,8,3,True,0.9970588235294118,1.0,0.0044195111678323505
+f1_image,8,library adjusted values,8,3,True,0.9823529411764707,1.0,0.009637386063878706
+f1_image,9,hybrid (shifted),9,3,True,0.9852941176470588,1.0,0.002231690758427772
+f1_image,9,best baseline (shifted): RegressionMSR,1009,3,True,0.9794117647058824,1.0,0.0019561850760986873
+f1_image,9,best baseline (shifted): RegressionMSR,2009,3,True,0.9441176470588234,1.0,0.0029599668162270582
+f1_image,9,best baseline (shifted): RegressionMSR,9,3,True,0.976470588235294,1.0,0.005056777891870937
+f1_image,9,library adjusted values,9,3,True,0.9852941176470588,1.0,0.002231690758427763
+f1_image,10,hybrid (shifted),10,3,True,0.9911764705882352,1.0,0.004460882299483407
+f1_image,10,best baseline (shifted): RegressionMSR,10,2,True,0.961764705882353,1.0,0.015499637261886969
+f1_image,10,best baseline (shifted): RegressionMSR,1010,3,True,0.9911764705882352,1.0,0.011004601282195445
+f1_image,10,best baseline (shifted): RegressionMSR,2010,3,True,0.9941176470588234,1.0,0.0076427779046314955
+f1_image,10,library adjusted values,10,3,True,0.9911764705882352,1.0,0.004460882299483383
+f1_image,11,hybrid (shifted),11,3,True,0.9852941176470588,1.0,0.004576745061973257
+f1_image,11,best baseline (shifted): RegressionMSR,1011,3,True,0.9705882352941176,1.0,0.00586984353016008
+f1_image,11,best baseline (shifted): RegressionMSR,11,3,True,0.9794117647058824,1.0,0.008685819477257089
+f1_image,11,best baseline (shifted): RegressionMSR,2011,3,True,0.9676470588235294,1.0,0.004640501164272277
+f1_image,11,library adjusted values,11,3,True,0.9852941176470588,1.0,0.004576745061973266
+f1_image,12,hybrid (shifted),12,3,True,1.0,1.0,0.001019825837361537
+f1_image,12,best baseline (shifted): RegressionMSR,1012,3,True,0.9852941176470588,1.0,0.0029555305728174754
+f1_image,12,best baseline (shifted): RegressionMSR,12,3,True,0.976470588235294,1.0,0.006087370196665866
+f1_image,12,best baseline (shifted): RegressionMSR,2012,3,True,0.976470588235294,1.0,0.007605333945550515
+f1_image,12,library adjusted values,12,3,True,1.0,1.0,0.0010198258373614658
+f1_image,13,hybrid (shifted),13,3,True,0.9911764705882352,1.0,0.003271483086845263
+f1_image,13,best baseline (shifted): RegressionMSR,1013,3,True,0.9941176470588234,1.0,0.005468887977877061
+f1_image,13,best baseline (shifted): RegressionMSR,13,3,True,0.9735294117647059,1.0,0.00855829060606496
+f1_image,13,best baseline (shifted): RegressionMSR,2013,3,True,0.988235294117647,1.0,0.0073490115263211975
+f1_image,13,library adjusted values,13,3,True,0.9911764705882352,1.0,0.0032714830868453295
+f1_image,14,hybrid (shifted),14,3,True,0.9911764705882352,1.0,0.0002648629525996362
+f1_image,14,best baseline (shifted): RegressionMSR,1014,3,True,0.9911764705882352,1.0,0.0005102654650685008
+f1_image,14,best baseline (shifted): RegressionMSR,14,3,True,0.9823529411764707,1.0,0.0012184116487849945
+f1_image,14,best baseline (shifted): RegressionMSR,2014,2,True,0.9911764705882352,1.0,0.0009982883835624853
+f1_image,14,library adjusted values,14,3,True,0.9911764705882352,1.0,0.000264862952599635
+f1_image,15,hybrid (shifted),15,3,True,0.9794117647058824,1.0,0.008718016351290343
+f1_image,15,best baseline (shifted): RegressionMSR,1015,2,True,0.9941176470588234,1.0,0.00919333065068512
+f1_image,15,best baseline (shifted): RegressionMSR,15,3,True,0.988235294117647,1.0,0.007616224336437419
+f1_image,15,best baseline (shifted): RegressionMSR,2015,2,True,0.988235294117647,1.0,0.013827381201938615
+f1_image,15,library adjusted values,15,3,True,0.9794117647058824,1.0,0.008718016351290341
+f1_image,16,hybrid (shifted),16,3,True,0.9823529411764707,1.0,0.0031696785201705754
+f1_image,16,best baseline (shifted): RegressionMSR,1016,3,False,0.9529411764705882,1.0,0.009933159338230805
+f1_image,16,best baseline (shifted): RegressionMSR,16,2,True,0.9794117647058824,1.0,0.004521385609379563
+f1_image,16,best baseline (shifted): RegressionMSR,2016,3,False,0.9823529411764707,1.0,0.012225048749872255
+f1_image,16,library adjusted values,16,3,True,0.9823529411764707,1.0,0.0031696785201705806
+f1_image,17,hybrid (shifted),17,3,True,0.9852941176470588,1.0,0.0005352526460938086
+f1_image,17,best baseline (shifted): RegressionMSR,1017,3,True,0.9735294117647059,1.0,0.0059122696603021874
+f1_image,17,best baseline (shifted): RegressionMSR,17,3,True,0.9794117647058824,1.0,0.001798038856763426
+f1_image,17,best baseline (shifted): RegressionMSR,2017,3,True,0.9823529411764707,1.0,0.004398469294504723
+f1_image,17,library adjusted values,17,3,True,0.9852941176470588,1.0,0.0005352526460938033
+f1_image,18,hybrid (shifted),18,3,True,0.9794117647058824,1.0,0.001794325868790029
+f1_image,18,best baseline (shifted): RegressionMSR,1018,3,True,0.9970588235294118,1.0,0.0029658754785029037
+f1_image,18,best baseline (shifted): RegressionMSR,18,3,True,0.9588235294117649,1.0,0.004639485767002334
+f1_image,18,best baseline (shifted): RegressionMSR,2018,3,True,0.988235294117647,1.0,0.004486655659974341
+f1_image,18,library adjusted values,18,3,True,0.9794117647058824,1.0,0.0017943258687900046
+f1_image,19,hybrid (shifted),19,3,True,0.9705882352941176,1.0,0.0035799009936851095
+f1_image,19,best baseline (shifted): RegressionMSR,1019,3,True,0.9529411764705882,1.0,0.0075360910280779635
+f1_image,19,best baseline (shifted): RegressionMSR,19,3,True,0.9970588235294118,1.0,0.005352301731710865
+f1_image,19,best baseline (shifted): RegressionMSR,2019,3,False,0.9676470588235294,1.0,0.007805493622952146
+f1_image,19,library adjusted values,19,3,True,0.9705882352941176,1.0,0.0035799009936851025
+f1_image,20,hybrid (shifted),20,3,True,0.976470588235294,1.0,0.004563233382522111
+f1_image,20,best baseline (shifted): RegressionMSR,1020,3,True,0.9941176470588234,1.0,0.007362997816043874
+f1_image,20,best baseline (shifted): RegressionMSR,20,3,False,0.9735294117647059,1.0,0.013316069111055094
+f1_image,20,best baseline (shifted): RegressionMSR,2020,3,True,0.9705882352941176,1.0,0.006154575440853332
+f1_image,20,library adjusted values,20,3,True,0.976470588235294,1.0,0.0045632333825221015
+f1_image,21,hybrid (shifted),21,3,True,0.9941176470588234,1.0,0.003235876406281865
+f1_image,21,best baseline (shifted): RegressionMSR,1021,3,True,0.976470588235294,1.0,0.011773134639574285
+f1_image,21,best baseline (shifted): RegressionMSR,2021,3,True,0.976470588235294,1.0,0.011596322984534486
+f1_image,21,best baseline (shifted): RegressionMSR,21,2,True,0.976470588235294,1.0,0.009451868976074555
+f1_image,21,library adjusted values,21,3,True,0.9941176470588234,1.0,0.003235876406281866
+f1_image,22,hybrid (shifted),22,3,True,0.9970588235294118,1.0,0.0010249210842561821
+f1_image,22,best baseline (shifted): RegressionMSR,1022,3,True,0.9852941176470588,1.0,0.03015113973409603
+f1_image,22,best baseline (shifted): RegressionMSR,2022,3,True,0.9852941176470588,1.0,0.014086559955186139
+f1_image,22,best baseline (shifted): RegressionMSR,22,3,True,0.976470588235294,1.0,0.04048751382798861
+f1_image,22,library adjusted values,22,3,True,0.9970588235294118,1.0,0.0010249210842561997
+f1_image,23,hybrid (shifted),23,3,True,0.9705882352941176,1.0,0.0018949867444442133
+f1_image,23,best baseline (shifted): RegressionMSR,1023,3,True,0.9676470588235294,1.0,0.005470377216509287
+f1_image,23,best baseline (shifted): RegressionMSR,2023,3,True,0.976470588235294,1.0,0.006949695544216011
+f1_image,23,best baseline (shifted): RegressionMSR,23,2,True,0.961764705882353,1.0,0.008652481929619857
+f1_image,23,library adjusted values,23,3,True,0.9705882352941176,1.0,0.0018949867444442022
+f1_image,24,hybrid (shifted),24,2,True,0.988235294117647,1.0,0.005256300745423514
+f1_image,24,best baseline (shifted): RegressionMSR,1024,2,True,0.976470588235294,0.9333333333333333,0.03619455981832228
+f1_image,24,best baseline (shifted): RegressionMSR,2024,1,True,0.9529411764705882,1.0,0.011596461311631934
+f1_image,24,best baseline (shifted): RegressionMSR,24,2,True,0.9735294117647059,1.0,0.014997955291137744
+f1_image,24,library adjusted values,24,2,True,0.988235294117647,1.0,0.005256300745423454
+f1_image,25,hybrid (shifted),25,3,True,0.9235294117647058,1.0,0.001684648633712861
+f1_image,25,best baseline (shifted): RegressionMSR,1025,3,True,0.9352941176470588,1.0,0.009545329154236266
+f1_image,25,best baseline (shifted): RegressionMSR,2025,3,True,0.9235294117647058,1.0,0.006419748623009512
+f1_image,25,best baseline (shifted): RegressionMSR,25,3,True,0.9588235294117649,1.0,0.012324163851650268
+f1_image,25,library adjusted values,25,3,True,0.9235294117647058,1.0,0.0016846486337128497
+f1_image,26,hybrid (shifted),26,3,True,0.9676470588235294,1.0,0.0007094564998753105
+f1_image,26,best baseline (shifted): RegressionMSR,1026,3,True,0.9970588235294118,1.0,0.000747258661588068
+f1_image,26,best baseline (shifted): RegressionMSR,2026,3,True,0.9970588235294118,1.0,0.0008406015923783914
+f1_image,26,best baseline (shifted): RegressionMSR,26,2,True,0.9941176470588234,1.0,0.0018694246461707163
+f1_image,26,library adjusted values,26,3,True,0.9676470588235294,1.0,0.0007094564998753332
+f1_image,27,hybrid (shifted),27,3,True,0.9941176470588234,1.0,0.00024494750023589256
+f1_image,27,best baseline (shifted): RegressionMSR,1027,3,True,0.9705882352941176,1.0,0.0015186000304427145
+f1_image,27,best baseline (shifted): RegressionMSR,2027,2,True,0.988235294117647,1.0,0.0010919392645655376
+f1_image,27,best baseline (shifted): RegressionMSR,27,3,True,0.9852941176470588,1.0,0.0005168371343106307
+f1_image,27,library adjusted values,27,3,True,0.9941176470588234,1.0,0.00024494750023589554
+f1_image,28,hybrid (shifted),28,3,True,0.9941176470588234,1.0,0.0021827616681612334
+f1_image,28,best baseline (shifted): RegressionMSR,1028,3,True,0.9941176470588234,1.0,0.0031041557229718074
+f1_image,28,best baseline (shifted): RegressionMSR,2028,3,True,0.9970588235294118,1.0,0.005062435221282985
+f1_image,28,best baseline (shifted): RegressionMSR,28,3,True,0.9852941176470588,1.0,0.011175695993549204
+f1_image,28,library adjusted values,28,3,True,0.9941176470588234,1.0,0.002182761668161223
+f1_image,29,hybrid (shifted),29,3,True,0.9941176470588234,1.0,0.0006529389808878769
+f1_image,29,best baseline (shifted): RegressionMSR,1029,3,True,0.9941176470588234,1.0,0.0018852441595026402
+f1_image,29,best baseline (shifted): RegressionMSR,2029,3,True,0.988235294117647,1.0,0.0013300144793595774
+f1_image,29,best baseline (shifted): RegressionMSR,29,3,True,0.9911764705882352,1.0,0.0015878583866428641
+f1_image,29,library adjusted values,29,3,True,0.9941176470588234,1.0,0.0006529389808878685
+f1_text,0,hybrid (shifted),0,3,True,0.9956043956043955,1.0,0.0002897622911245121
+f1_text,0,best baseline (shifted): OddSHAP-eta5,0,3,True,0.9780219780219781,1.0,0.00614992939598297
+f1_text,0,best baseline (shifted): OddSHAP-eta5,1000,3,True,0.9912087912087912,1.0,0.00545654900597896
+f1_text,0,best baseline (shifted): OddSHAP-eta5,2000,3,True,0.9824175824175824,1.0,0.0038421996613730277
+f1_text,0,library adjusted values,0,3,True,0.9956043956043955,1.0,0.0002897622911245121
+f1_text,1,hybrid (shifted),1,3,True,0.9956043956043955,1.0,0.00039679059861565916
+f1_text,1,best baseline (shifted): OddSHAP-eta5,1,3,True,1.0,1.0,0.0029061770434787412
+f1_text,1,best baseline (shifted): OddSHAP-eta5,1001,3,True,0.9956043956043955,1.0,0.0033777843868193435
+f1_text,1,best baseline (shifted): OddSHAP-eta5,2001,3,True,0.9956043956043955,1.0,0.0018193428602915824
+f1_text,1,library adjusted values,1,3,True,0.9956043956043955,1.0,0.00039679059861565916
+f1_text,2,hybrid (shifted),2,3,True,0.9956043956043955,1.0,0.0002636139607072965
+f1_text,2,best baseline (shifted): OddSHAP-eta5,1002,3,True,0.9956043956043955,1.0,0.002031172308542055
+f1_text,2,best baseline (shifted): OddSHAP-eta5,2,2,True,0.9824175824175824,1.0,0.006152710130776173
+f1_text,2,best baseline (shifted): OddSHAP-eta5,2002,3,True,1.0,1.0,0.001069345128569338
+f1_text,2,library adjusted values,2,3,True,0.9956043956043955,1.0,0.0002636139607072965
+f1_text,3,hybrid (shifted),3,3,True,0.9868131868131869,1.0,0.0006803519594230488
+f1_text,3,best baseline (shifted): OddSHAP-eta5,1003,2,True,0.9604395604395607,1.0,0.00828302562751392
+f1_text,3,best baseline (shifted): OddSHAP-eta5,2003,2,True,0.9780219780219781,1.0,0.004880875224125122
+f1_text,3,best baseline (shifted): OddSHAP-eta5,3,3,True,0.9824175824175824,1.0,0.0028232136779218694
+f1_text,3,library adjusted values,3,3,True,0.9868131868131869,1.0,0.0006803519594230488
+f1_text,4,hybrid (shifted),4,3,True,0.9956043956043955,1.0,0.002025449030701822
+f1_text,4,best baseline (shifted): OddSHAP-eta5,1004,2,True,0.9868131868131869,1.0,0.010262329639291074
+f1_text,4,best baseline (shifted): OddSHAP-eta5,2004,3,True,0.9956043956043955,1.0,0.0030233238330216045
+f1_text,4,best baseline (shifted): OddSHAP-eta5,4,3,True,0.9824175824175824,1.0,0.005725182396092871
+f1_text,4,library adjusted values,4,3,True,0.9956043956043955,1.0,0.002025449030701822
+f1_text,5,hybrid (shifted),5,3,True,0.9956043956043955,1.0,0.0003029976297292162
+f1_text,5,best baseline (shifted): OddSHAP-eta5,1005,3,True,0.9692307692307693,1.0,0.0027637229566885163
+f1_text,5,best baseline (shifted): OddSHAP-eta5,2005,3,True,0.9824175824175824,1.0,0.004292107365173774
+f1_text,5,best baseline (shifted): OddSHAP-eta5,5,2,True,0.956043956043956,1.0,0.003664926555097995
+f1_text,5,library adjusted values,5,3,True,0.9956043956043955,1.0,0.0003029976297292162
+f1_text,6,hybrid (shifted),6,3,True,1.0,1.0,0.000260332890799994
+f1_text,6,best baseline (shifted): OddSHAP-eta5,1006,3,True,1.0,1.0,0.0008995638731480934
+f1_text,6,best baseline (shifted): OddSHAP-eta5,2006,2,True,0.9780219780219781,1.0,0.0011705217143639255
+f1_text,6,best baseline (shifted): OddSHAP-eta5,6,2,True,0.9736263736263736,1.0,0.0038699167346548883
+f1_text,6,library adjusted values,6,3,True,1.0,1.0,0.000260332890799994
+f1_text,7,hybrid (shifted),7,3,True,0.9604395604395607,1.0,0.00023776414100507004
+f1_text,7,best baseline (shifted): OddSHAP-eta5,1007,3,True,0.956043956043956,1.0,0.0006616305420697322
+f1_text,7,best baseline (shifted): OddSHAP-eta5,2007,3,True,0.9912087912087912,1.0,0.0011387687885873676
+f1_text,7,best baseline (shifted): OddSHAP-eta5,7,3,True,0.9824175824175824,1.0,0.0018243591667689006
+f1_text,7,library adjusted values,7,3,True,0.9604395604395607,1.0,0.00023776414100507004
+f1_text,8,hybrid (shifted),8,3,True,0.9868131868131869,1.0,0.0003137630039888397
+f1_text,8,best baseline (shifted): OddSHAP-eta5,1008,3,True,0.9912087912087912,1.0,0.00268869131758006
+f1_text,8,best baseline (shifted): OddSHAP-eta5,2008,3,True,0.9868131868131869,1.0,0.0021901315267444845
+f1_text,8,best baseline (shifted): OddSHAP-eta5,8,3,True,0.9956043956043955,1.0,0.0017404768212065794
+f1_text,8,library adjusted values,8,3,True,0.9868131868131869,1.0,0.0003137630039888397
+f1_text,9,hybrid (shifted),9,3,True,0.9780219780219781,1.0,0.0014571171741941508
+f1_text,9,best baseline (shifted): OddSHAP-eta5,1009,3,True,0.9604395604395607,1.0,0.005555792536302291
+f1_text,9,best baseline (shifted): OddSHAP-eta5,2009,3,False,0.9692307692307693,1.0,0.004528882727356491
+f1_text,9,best baseline (shifted): OddSHAP-eta5,9,3,True,0.9692307692307693,1.0,0.007089641302251625
+f1_text,9,library adjusted values,9,3,True,0.9780219780219781,1.0,0.0014571171741941508
+f1_text,10,hybrid (shifted),10,3,True,1.0,1.0,0.0002038133571310489
+f1_text,10,best baseline (shifted): OddSHAP-eta5,10,3,True,0.9956043956043955,1.0,0.0013637882168735119
+f1_text,10,best baseline (shifted): OddSHAP-eta5,1010,3,True,0.9868131868131869,1.0,0.0016122687839719208
+f1_text,10,best baseline (shifted): OddSHAP-eta5,2010,3,True,0.9912087912087912,1.0,0.0020119595070082325
+f1_text,10,library adjusted values,10,3,True,1.0,1.0,0.0002038133571310489
+f1_text,11,hybrid (shifted),11,3,True,0.9912087912087912,1.0,0.0014165506326387677
+f1_text,11,best baseline (shifted): OddSHAP-eta5,1011,3,True,0.9340659340659341,1.0,0.018336552542383394
+f1_text,11,best baseline (shifted): OddSHAP-eta5,11,3,True,0.9824175824175824,1.0,0.005973317861295439
+f1_text,11,best baseline (shifted): OddSHAP-eta5,2011,3,True,0.9692307692307693,1.0,0.008346478726964056
+f1_text,11,library adjusted values,11,3,True,0.9912087912087912,1.0,0.0014165506326387677
+f1_text,12,hybrid (shifted),12,3,True,0.9912087912087912,1.0,0.0004982898245649154
+f1_text,12,best baseline (shifted): OddSHAP-eta5,1012,3,True,0.9824175824175824,1.0,0.003920216965693049
+f1_text,12,best baseline (shifted): OddSHAP-eta5,12,3,True,0.9868131868131869,1.0,0.007760285770079474
+f1_text,12,best baseline (shifted): OddSHAP-eta5,2012,2,True,0.956043956043956,1.0,0.004624220840631254
+f1_text,12,library adjusted values,12,3,True,0.9912087912087912,1.0,0.0004982898245649154
+f1_text,13,hybrid (shifted),13,3,True,1.0,1.0,0.0004069364185891646
+f1_text,13,best baseline (shifted): OddSHAP-eta5,1013,3,True,0.9648351648351648,1.0,0.0013784227149860708
+f1_text,13,best baseline (shifted): OddSHAP-eta5,13,3,True,0.9604395604395607,1.0,0.002776019909310081
+f1_text,13,best baseline (shifted): OddSHAP-eta5,2013,3,True,0.9956043956043955,1.0,0.000936792264408739
+f1_text,13,library adjusted values,13,3,True,1.0,1.0,0.0004069364185891646
+f1_text,14,hybrid (shifted),14,3,True,0.9956043956043955,1.0,0.0009337066248333609
+f1_text,14,best baseline (shifted): OddSHAP-eta5,1014,3,True,0.9780219780219781,1.0,0.012529489387187353
+f1_text,14,best baseline (shifted): OddSHAP-eta5,14,3,True,0.9736263736263736,1.0,0.007699106986402756
+f1_text,14,best baseline (shifted): OddSHAP-eta5,2014,2,True,0.9868131868131869,1.0,0.006722274383435012
+f1_text,14,library adjusted values,14,3,True,0.9956043956043955,1.0,0.0009337066248333609
+f1_text,15,hybrid (shifted),15,3,True,1.0,1.0,0.00047287132649478036
+f1_text,15,best baseline (shifted): OddSHAP-eta5,1015,3,True,1.0,1.0,0.004526928807734253
+f1_text,15,best baseline (shifted): OddSHAP-eta5,15,3,True,0.9868131868131869,1.0,0.004200314190770373
+f1_text,15,best baseline (shifted): OddSHAP-eta5,2015,3,True,0.9824175824175824,1.0,0.004285401513152068
+f1_text,15,library adjusted values,15,3,True,1.0,1.0,0.00047287132649478036
+f1_text,16,hybrid (shifted),16,3,True,1.0,1.0,0.00021475623410376662
+f1_text,16,best baseline (shifted): OddSHAP-eta5,1016,3,True,0.9736263736263736,1.0,0.005045611137958499
+f1_text,16,best baseline (shifted): OddSHAP-eta5,16,3,True,0.9824175824175824,1.0,0.0033296199805999283
+f1_text,16,best baseline (shifted): OddSHAP-eta5,2016,3,True,0.9736263736263736,1.0,0.0043442026174785025
+f1_text,16,library adjusted values,16,3,True,1.0,1.0,0.00021475623410376662
+f1_text,17,hybrid (shifted),17,3,True,0.9912087912087912,1.0,0.0002926995590896057
+f1_text,17,best baseline (shifted): OddSHAP-eta5,1017,3,True,0.9428571428571428,1.0,0.0021633038060925825
+f1_text,17,best baseline (shifted): OddSHAP-eta5,17,3,True,0.9824175824175824,1.0,0.002765620099757575
+f1_text,17,best baseline (shifted): OddSHAP-eta5,2017,3,True,0.9340659340659341,1.0,0.0020586031307548115
+f1_text,17,library adjusted values,17,3,True,0.9912087912087912,1.0,0.0002926995590896057
+f1_text,18,hybrid (shifted),18,3,True,0.9912087912087912,1.0,0.0007012538929883983
+f1_text,18,best baseline (shifted): OddSHAP-eta5,1018,3,True,0.9868131868131869,1.0,0.0028837377562070565
+f1_text,18,best baseline (shifted): OddSHAP-eta5,18,2,True,0.9956043956043955,1.0,0.003762158928304394
+f1_text,18,best baseline (shifted): OddSHAP-eta5,2018,2,True,0.9648351648351648,1.0,0.003439577860244217
+f1_text,18,library adjusted values,18,3,True,0.9912087912087912,1.0,0.0007012538929883983
+f1_text,19,hybrid (shifted),19,3,True,0.9912087912087912,1.0,0.0001054384899790884
+f1_text,19,best baseline (shifted): OddSHAP-eta5,1019,2,True,0.9868131868131869,1.0,0.0005795006182904023
+f1_text,19,best baseline (shifted): OddSHAP-eta5,19,3,True,0.9648351648351648,1.0,0.0005814702047365894
+f1_text,19,best baseline (shifted): OddSHAP-eta5,2019,2,True,0.9956043956043955,1.0,0.000723665443468949
+f1_text,19,library adjusted values,19,3,True,0.9912087912087912,1.0,0.0001054384899790884
+f1_text,20,hybrid (shifted),20,3,True,0.9956043956043955,1.0,0.00041040414074378556
+f1_text,20,best baseline (shifted): OddSHAP-eta5,1020,3,True,0.9912087912087912,1.0,0.0022414552902304432
+f1_text,20,best baseline (shifted): OddSHAP-eta5,20,3,True,0.9912087912087912,1.0,0.0012781546218360478
+f1_text,20,best baseline (shifted): OddSHAP-eta5,2020,3,True,0.9912087912087912,1.0,0.0039212570834960365
+f1_text,20,library adjusted values,20,3,True,0.9956043956043955,1.0,0.00041040414074378556
+f1_text,21,hybrid (shifted),21,3,True,1.0,1.0,0.00037039159598294894
+f1_text,21,best baseline (shifted): OddSHAP-eta5,1021,3,True,0.9956043956043955,1.0,0.0034418857752525306
+f1_text,21,best baseline (shifted): OddSHAP-eta5,2021,3,True,0.9780219780219781,1.0,0.004709416136530874
+f1_text,21,best baseline (shifted): OddSHAP-eta5,21,2,True,0.9648351648351648,1.0,0.004710788729312887
+f1_text,21,library adjusted values,21,3,True,1.0,1.0,0.00037039159598294894
+f1_text,22,hybrid (shifted),22,3,True,0.9912087912087912,1.0,0.0004457294735630684
+f1_text,22,best baseline (shifted): OddSHAP-eta5,1022,3,True,0.9912087912087912,1.0,0.0020351602246103224
+f1_text,22,best baseline (shifted): OddSHAP-eta5,2022,3,True,0.9956043956043955,1.0,0.001545007352272604
+f1_text,22,best baseline (shifted): OddSHAP-eta5,22,3,True,0.9472527472527472,1.0,0.0024292098553992886
+f1_text,22,library adjusted values,22,3,True,0.9912087912087912,1.0,0.0004457294735630684
+f1_text,23,hybrid (shifted),23,3,True,0.9956043956043955,1.0,0.0008136460953937381
+f1_text,23,best baseline (shifted): OddSHAP-eta5,1023,3,True,0.9912087912087912,1.0,0.0024700964824677586
+f1_text,23,best baseline (shifted): OddSHAP-eta5,2023,3,True,0.9648351648351648,1.0,0.0045918139875827475
+f1_text,23,best baseline (shifted): OddSHAP-eta5,23,3,True,0.9648351648351648,1.0,0.0029473704624291327
+f1_text,23,library adjusted values,23,3,True,0.9956043956043955,1.0,0.0008136460953937381
+f1_text,24,hybrid (shifted),24,3,True,0.9780219780219781,1.0,0.0001951896919263821
+f1_text,24,best baseline (shifted): OddSHAP-eta5,1024,3,True,0.9692307692307693,1.0,0.00035016994590793016
+f1_text,24,best baseline (shifted): OddSHAP-eta5,2024,2,True,0.9824175824175824,1.0,0.0004366629912413597
+f1_text,24,best baseline (shifted): OddSHAP-eta5,24,3,True,0.8989010989010989,1.0,0.0009043489731529514
+f1_text,24,library adjusted values,24,3,True,0.9780219780219781,1.0,0.0001951896919263821
+f1_text,25,hybrid (shifted),25,3,True,0.9956043956043955,1.0,0.0006994166732580043
+f1_text,25,best baseline (shifted): OddSHAP-eta5,1025,3,True,0.9912087912087912,1.0,0.0032674373805594305
+f1_text,25,best baseline (shifted): OddSHAP-eta5,2025,3,True,1.0,1.0,0.006869850397547085
+f1_text,25,best baseline (shifted): OddSHAP-eta5,25,3,True,0.9824175824175824,1.0,0.003456114698386606
+f1_text,25,library adjusted values,25,3,True,0.9956043956043955,1.0,0.0006994166732580043
+f1_text,26,hybrid (shifted),26,3,True,1.0,1.0,0.0012604485017787004
+f1_text,26,best baseline (shifted): OddSHAP-eta5,1026,3,True,0.9956043956043955,1.0,0.008218508197133914
+f1_text,26,best baseline (shifted): OddSHAP-eta5,2026,3,True,0.9956043956043955,1.0,0.0029775323992960946
+f1_text,26,best baseline (shifted): OddSHAP-eta5,26,3,True,0.9912087912087912,1.0,0.00799868479390297
+f1_text,26,library adjusted values,26,3,True,1.0,1.0,0.0012604485017787004
+f1_text,27,hybrid (shifted),27,3,True,0.9824175824175824,1.0,0.0010280080303848324
+f1_text,27,best baseline (shifted): OddSHAP-eta5,1027,3,True,0.9604395604395607,1.0,0.003617715397724079
+f1_text,27,best baseline (shifted): OddSHAP-eta5,2027,3,True,0.9736263736263736,1.0,0.0031744885698592796
+f1_text,27,best baseline (shifted): OddSHAP-eta5,27,3,True,0.9604395604395607,1.0,0.004663611285093113
+f1_text,27,library adjusted values,27,3,True,0.9824175824175824,1.0,0.0010280080303848324
+f1_text,28,hybrid (shifted),28,3,True,0.9956043956043955,1.0,0.0003020953582443614
+f1_text,28,best baseline (shifted): OddSHAP-eta5,1028,3,True,0.9956043956043955,1.0,0.0011624233096206853
+f1_text,28,best baseline (shifted): OddSHAP-eta5,2028,3,True,0.9956043956043955,1.0,0.0009460546812180243
+f1_text,28,best baseline (shifted): OddSHAP-eta5,28,3,True,0.9912087912087912,1.0,0.0021290676198651563
+f1_text,28,library adjusted values,28,3,True,0.9956043956043955,1.0,0.0003020953582443614
+f1_text,29,hybrid (shifted),29,3,True,0.9824175824175824,1.0,0.00014483954821060347
+f1_text,29,best baseline (shifted): OddSHAP-eta5,1029,3,True,0.9824175824175824,1.0,0.000822363928333515
+f1_text,29,best baseline (shifted): OddSHAP-eta5,2029,3,True,0.9164835164835166,1.0,0.0011673109175638337
+f1_text,29,best baseline (shifted): OddSHAP-eta5,29,3,True,0.9692307692307693,1.0,0.001148587942600648
+f1_text,29,library adjusted values,29,3,True,0.9824175824175824,1.0,0.00014483954821060347
+f1_image,30,hybrid (shifted),30,3,True,0.961764705882353,1.0,0.03682859061323692
+f1_image,30,best baseline (shifted): RegressionMSR,1030,2,True,0.9470588235294116,1.0,0.02922858679371036
+f1_image,30,best baseline (shifted): RegressionMSR,2030,3,True,0.9470588235294116,1.0,0.011424256684003509
+f1_image,30,best baseline (shifted): RegressionMSR,30,3,True,0.9647058823529412,1.0,0.01282728377363513
+f1_image,30,library adjusted values,30,3,True,0.961764705882353,1.0,0.03682859061323696
+f1_image,31,hybrid (shifted),31,3,True,0.988235294117647,1.0,0.0010823824738481714
+f1_image,31,best baseline (shifted): RegressionMSR,1031,3,True,0.9735294117647059,1.0,0.0030088686041923264
+f1_image,31,best baseline (shifted): RegressionMSR,2031,2,True,0.9794117647058824,1.0,0.004194166358740753
+f1_image,31,best baseline (shifted): RegressionMSR,31,3,True,0.976470588235294,1.0,0.003823016671407132
+f1_image,31,library adjusted values,31,3,True,0.988235294117647,1.0,0.0010823824738481725
+f1_image,32,hybrid (shifted),32,3,True,0.9823529411764707,1.0,0.0021037210095991065
+f1_image,32,best baseline (shifted): RegressionMSR,1032,3,True,0.9852941176470588,1.0,0.003336707983004026
+f1_image,32,best baseline (shifted): RegressionMSR,2032,3,True,0.9823529411764707,1.0,0.0051026873198135305
+f1_image,32,best baseline (shifted): RegressionMSR,32,3,True,0.988235294117647,1.0,0.002521914218668023
+f1_image,32,library adjusted values,32,3,True,0.9823529411764707,1.0,0.0021037210095991216
+f1_image,33,hybrid (shifted),33,3,True,0.988235294117647,1.0,0.004008575573604878
+f1_image,33,best baseline (shifted): RegressionMSR,1033,3,True,0.9911764705882352,1.0,0.010723259246045856
+f1_image,33,best baseline (shifted): RegressionMSR,2033,3,True,0.988235294117647,1.0,0.007931648125914119
+f1_image,33,best baseline (shifted): RegressionMSR,33,3,True,0.9823529411764707,1.0,0.005896316929995673
+f1_image,33,library adjusted values,33,3,True,0.988235294117647,1.0,0.004008575573604881
+f1_image,34,hybrid (shifted),34,3,True,0.9911764705882352,1.0,0.003855954313117508
+f1_image,34,best baseline (shifted): RegressionMSR,1034,3,True,0.988235294117647,1.0,0.005773785404276121
+f1_image,34,best baseline (shifted): RegressionMSR,2034,3,True,0.961764705882353,1.0,0.0052878372006184265
+f1_image,34,best baseline (shifted): RegressionMSR,34,3,True,0.9705882352941176,1.0,0.0046259382235783264
+f1_image,34,library adjusted values,34,3,True,0.9911764705882352,1.0,0.0038559543131175458
+f1_image,35,hybrid (shifted),35,3,True,0.9794117647058824,1.0,0.01186144027033341
+f1_image,35,best baseline (shifted): RegressionMSR,1035,3,True,0.9529411764705882,1.0,0.016110262941098793
+f1_image,35,best baseline (shifted): RegressionMSR,2035,3,True,0.9852941176470588,1.0,0.01501174038203914
+f1_image,35,best baseline (shifted): RegressionMSR,35,3,True,0.9735294117647059,1.0,0.021404508828482882
+f1_image,35,library adjusted values,35,3,True,0.9794117647058824,1.0,0.011861440270333362
+f1_image,36,hybrid (shifted),36,2,True,0.9735294117647059,1.0,0.004876836624294096
+f1_image,36,best baseline (shifted): RegressionMSR,1036,3,True,0.976470588235294,1.0,0.002958391092722967
+f1_image,36,best baseline (shifted): RegressionMSR,2036,3,True,0.9647058823529412,1.0,0.0022423272188727148
+f1_image,36,best baseline (shifted): RegressionMSR,36,2,True,0.976470588235294,1.0,0.0017055315039634464
+f1_image,36,library adjusted values,36,2,True,0.9735294117647059,1.0,0.004876836624294088
+f1_image,37,hybrid (shifted),37,3,True,0.9794117647058824,1.0,0.0029989579615687023
+f1_image,37,best baseline (shifted): RegressionMSR,1037,3,True,0.8617647058823529,1.0,0.006136418059850596
+f1_image,37,best baseline (shifted): RegressionMSR,2037,3,True,0.988235294117647,1.0,0.00443931630297153
+f1_image,37,best baseline (shifted): RegressionMSR,37,3,True,0.988235294117647,1.0,0.0033062972167044687
+f1_image,37,library adjusted values,37,3,True,0.9794117647058824,1.0,0.0029989579615687326
+f1_image,38,hybrid (shifted),38,3,False,0.9941176470588234,1.0,0.0033487415491751174
+f1_image,38,best baseline (shifted): RegressionMSR,1038,3,True,0.988235294117647,1.0,0.003711092074100394
+f1_image,38,best baseline (shifted): RegressionMSR,2038,3,False,0.9823529411764707,1.0,0.0027993381173990434
+f1_image,38,best baseline (shifted): RegressionMSR,38,3,True,0.9852941176470588,1.0,0.005034943623831822
+f1_image,38,library adjusted values,38,3,False,0.9941176470588234,1.0,0.0033487415491751144
+f1_image,39,hybrid (shifted),39,3,True,0.988235294117647,1.0,0.004399604385987224
+f1_image,39,best baseline (shifted): RegressionMSR,1039,3,True,0.9382352941176471,1.0,0.011077166502615594
+f1_image,39,best baseline (shifted): RegressionMSR,2039,3,True,0.976470588235294,1.0,0.007576309055900257
+f1_image,39,best baseline (shifted): RegressionMSR,39,3,True,0.9382352941176471,1.0,0.008769511260698564
+f1_image,39,library adjusted values,39,3,True,0.988235294117647,1.0,0.0043996043859873294
+f1_image,40,hybrid (shifted),40,3,True,0.9911764705882352,1.0,0.0007517219234083765
+f1_image,40,best baseline (shifted): RegressionMSR,1040,2,True,0.9794117647058824,1.0,0.0032166028133543273
+f1_image,40,best baseline (shifted): RegressionMSR,2040,3,True,0.9823529411764707,1.0,0.004733321314498423
+f1_image,40,best baseline (shifted): RegressionMSR,40,3,True,0.9647058823529412,1.0,0.006310853844397558
+f1_image,40,library adjusted values,40,3,True,0.9911764705882352,1.0,0.0007517219234083887
+f1_image,41,hybrid (shifted),41,3,True,0.9941176470588234,1.0,0.0009124118084105722
+f1_image,41,best baseline (shifted): RegressionMSR,1041,3,True,0.9529411764705882,1.0,0.002228359697479662
+f1_image,41,best baseline (shifted): RegressionMSR,2041,3,True,0.976470588235294,1.0,0.0035992924697978265
+f1_image,41,best baseline (shifted): RegressionMSR,41,3,True,0.988235294117647,1.0,0.0018486082174977076
+f1_image,41,library adjusted values,41,3,True,0.9941176470588234,1.0,0.0009124118084105739
+f1_image,42,hybrid (shifted),42,3,True,0.9823529411764707,1.0,0.005243039706510955
+f1_image,42,best baseline (shifted): RegressionMSR,1042,3,True,0.976470588235294,1.0,0.005167667637846452
+f1_image,42,best baseline (shifted): RegressionMSR,2042,3,True,0.9794117647058824,1.0,0.0029147985267258527
+f1_image,42,best baseline (shifted): RegressionMSR,42,3,True,0.9029411764705882,1.0,0.010821615389712581
+f1_image,42,library adjusted values,42,3,True,0.9823529411764707,1.0,0.005243039706510976
+f1_image,43,hybrid (shifted),43,3,False,0.9794117647058824,1.0,0.011856593698159877
+f1_image,43,best baseline (shifted): RegressionMSR,1043,3,True,0.9794117647058824,1.0,0.01847852827651545
+f1_image,43,best baseline (shifted): RegressionMSR,2043,3,False,0.9558823529411766,1.0,0.04974794313469532
+f1_image,43,best baseline (shifted): RegressionMSR,43,3,True,0.976470588235294,1.0,0.04434589496212423
+f1_image,43,library adjusted values,43,3,False,0.9794117647058824,1.0,0.011856593698159843
+f1_image,44,hybrid (shifted),44,3,True,0.976470588235294,1.0,0.0014069117834320918
+f1_image,44,best baseline (shifted): RegressionMSR,1044,3,True,0.9558823529411766,1.0,0.006095968534918673
+f1_image,44,best baseline (shifted): RegressionMSR,2044,3,True,0.961764705882353,1.0,0.011162824729642341
+f1_image,44,best baseline (shifted): RegressionMSR,44,3,True,0.9647058823529412,1.0,0.008070065917557778
+f1_image,44,library adjusted values,44,3,True,0.976470588235294,1.0,0.001406911783432082
+f1_image,45,hybrid (shifted),45,3,True,0.9852941176470588,1.0,0.002541911496119188
+f1_image,45,best baseline (shifted): RegressionMSR,1045,3,True,0.9676470588235294,1.0,0.0036243738730806683
+f1_image,45,best baseline (shifted): RegressionMSR,2045,3,True,0.9823529411764707,1.0,0.002307273502786005
+f1_image,45,best baseline (shifted): RegressionMSR,45,3,True,0.9852941176470588,1.0,0.0043536555669402574
+f1_image,45,library adjusted values,45,3,True,0.9852941176470588,1.0,0.0025419114961192212
+f1_image,46,hybrid (shifted),46,3,True,0.9970588235294118,1.0,0.0011605398374063688
+f1_image,46,best baseline (shifted): RegressionMSR,1046,3,True,0.988235294117647,1.0,0.004455520128751556
+f1_image,46,best baseline (shifted): RegressionMSR,2046,3,True,0.9970588235294118,1.0,0.007239068238777529
+f1_image,46,best baseline (shifted): RegressionMSR,46,3,True,0.9941176470588234,1.0,0.003491478845466861
+f1_image,46,library adjusted values,46,3,True,0.9970588235294118,1.0,0.0011605398374063655
+f1_image,47,hybrid (shifted),47,3,True,0.9970588235294118,1.0,0.0019803391169026774
+f1_image,47,best baseline (shifted): RegressionMSR,1047,3,True,0.988235294117647,1.0,0.012220934222467741
+f1_image,47,best baseline (shifted): RegressionMSR,2047,3,True,0.9970588235294118,1.0,0.007527170681011196
+f1_image,47,best baseline (shifted): RegressionMSR,47,2,True,0.988235294117647,1.0,0.014176626347097186
+f1_image,47,library adjusted values,47,3,True,0.9970588235294118,1.0,0.0019803391169026414
+f1_image,48,hybrid (shifted),48,3,True,0.9911764705882352,1.0,0.0010160906290864761
+f1_image,48,best baseline (shifted): RegressionMSR,1048,3,True,0.9911764705882352,1.0,0.016213225129967715
+f1_image,48,best baseline (shifted): RegressionMSR,2048,3,True,0.9823529411764707,1.0,0.044425163563692305
+f1_image,48,best baseline (shifted): RegressionMSR,48,3,True,0.9676470588235294,1.0,0.02111302908421913
+f1_image,48,library adjusted values,48,3,True,0.9911764705882352,1.0,0.0010160906290864688
+f1_image,49,hybrid (shifted),49,3,True,0.9735294117647059,1.0,0.0043328795885876166
+f1_image,49,best baseline (shifted): RegressionMSR,1049,3,True,0.9823529411764707,1.0,0.007733356252680426
+f1_image,49,best baseline (shifted): RegressionMSR,2049,2,True,0.9470588235294116,1.0,0.019658464959540975
+f1_image,49,best baseline (shifted): RegressionMSR,49,3,True,0.9588235294117649,1.0,0.019625972770590076
+f1_image,49,library adjusted values,49,3,True,0.9735294117647059,1.0,0.004332879588587553
+f1_image,50,hybrid (shifted),50,2,True,0.9294117647058824,1.0,0.005113684466401135
+f1_image,50,best baseline (shifted): RegressionMSR,1050,3,True,0.9735294117647059,1.0,0.005212134672179133
+f1_image,50,best baseline (shifted): RegressionMSR,2050,3,True,0.9823529411764707,1.0,0.005751712527644509
+f1_image,50,best baseline (shifted): RegressionMSR,50,3,True,0.988235294117647,1.0,0.005443778957140135
+f1_image,50,library adjusted values,50,2,True,0.9294117647058824,1.0,0.0051136844664011125
+f1_image,51,hybrid (shifted),51,3,True,0.9852941176470588,1.0,0.003552792014707066
+f1_image,51,best baseline (shifted): RegressionMSR,1051,3,True,0.9911764705882352,1.0,0.0018740928603414085
+f1_image,51,best baseline (shifted): RegressionMSR,2051,3,True,0.9823529411764707,1.0,0.0049456627845257395
+f1_image,51,best baseline (shifted): RegressionMSR,51,3,True,0.9852941176470588,1.0,0.005229394098517901
+f1_image,51,library adjusted values,51,3,True,0.9852941176470588,1.0,0.0035527920147070723
+f1_image,52,hybrid (shifted),52,3,False,0.9735294117647059,1.0,0.0035151513761592355
+f1_image,52,best baseline (shifted): RegressionMSR,1052,3,False,0.9852941176470588,1.0,0.007253935615289644
+f1_image,52,best baseline (shifted): RegressionMSR,2052,3,True,0.976470588235294,1.0,0.003977348157320099
+f1_image,52,best baseline (shifted): RegressionMSR,52,3,True,0.9588235294117649,1.0,0.017155990225210707
+f1_image,52,library adjusted values,52,3,False,0.9735294117647059,1.0,0.0035151513761592624
+f1_image,53,hybrid (shifted),53,3,True,0.988235294117647,1.0,0.005305414416762872
+f1_image,53,best baseline (shifted): RegressionMSR,1053,3,True,0.988235294117647,1.0,0.011379272807847644
+f1_image,53,best baseline (shifted): RegressionMSR,2053,3,True,0.976470588235294,1.0,0.0032832295410051885
+f1_image,53,best baseline (shifted): RegressionMSR,53,3,True,0.988235294117647,1.0,0.002566750639716477
+f1_image,53,library adjusted values,53,3,True,0.988235294117647,1.0,0.0053054144167628955
+f1_image,54,hybrid (shifted),54,3,True,0.9852941176470588,1.0,0.003864054845837968
+f1_image,54,best baseline (shifted): RegressionMSR,1054,3,True,0.9823529411764707,1.0,0.008692711773937814
+f1_image,54,best baseline (shifted): RegressionMSR,2054,3,True,0.9647058823529412,1.0,0.01672971657806844
+f1_image,54,best baseline (shifted): RegressionMSR,54,3,True,0.9470588235294116,1.0,0.012469136647650897
+f1_image,54,library adjusted values,54,3,True,0.9852941176470588,1.0,0.0038640548458380515
+f1_image,55,hybrid (shifted),55,3,True,0.9794117647058824,1.0,0.009137731328491256
+f1_image,55,best baseline (shifted): RegressionMSR,1055,3,True,0.9911764705882352,1.0,0.009532740896073193
+f1_image,55,best baseline (shifted): RegressionMSR,2055,3,False,0.9911764705882352,1.0,0.016852410445809533
+f1_image,55,best baseline (shifted): RegressionMSR,55,3,True,0.9911764705882352,1.0,0.01159893288785339
+f1_image,55,library adjusted values,55,3,True,0.9794117647058824,1.0,0.009137731328491295
+f1_image,56,hybrid (shifted),56,3,True,0.9823529411764707,1.0,0.0033447714193718665
+f1_image,56,best baseline (shifted): RegressionMSR,1056,3,True,0.9676470588235294,1.0,0.007761859338764491
+f1_image,56,best baseline (shifted): RegressionMSR,2056,3,True,0.9911764705882352,1.0,0.002533011527629098
+f1_image,56,best baseline (shifted): RegressionMSR,56,3,True,0.9941176470588234,1.0,0.0029016104849079244
+f1_image,56,library adjusted values,56,3,True,0.9823529411764707,1.0,0.0033447714193718327
+f1_image,57,hybrid (shifted),57,3,True,0.9941176470588234,1.0,0.005635687168191104
+f1_image,57,best baseline (shifted): RegressionMSR,1057,3,True,0.9970588235294118,1.0,0.00760440813277005
+f1_image,57,best baseline (shifted): RegressionMSR,2057,3,True,0.9852941176470588,1.0,0.012955384207453912
+f1_image,57,best baseline (shifted): RegressionMSR,57,3,True,0.976470588235294,1.0,0.01754067048330432
+f1_image,57,library adjusted values,57,3,True,0.9941176470588234,1.0,0.005635687168191081
+f1_image,58,hybrid (shifted),58,3,True,0.961764705882353,1.0,0.010366423516867023
+f1_image,58,best baseline (shifted): RegressionMSR,1058,3,True,0.961764705882353,1.0,0.013548592448470679
+f1_image,58,best baseline (shifted): RegressionMSR,2058,3,True,0.9676470588235294,1.0,0.013006536230407092
+f1_image,58,best baseline (shifted): RegressionMSR,58,3,True,0.9558823529411766,1.0,0.011914944579105595
+f1_image,58,library adjusted values,58,3,True,0.961764705882353,1.0,0.010366423516867021
+f1_image,59,hybrid (shifted),59,3,False,0.988235294117647,1.0,0.004365802589110779
+f1_image,59,best baseline (shifted): RegressionMSR,1059,3,True,0.9941176470588234,1.0,0.005599192971855824
+f1_image,59,best baseline (shifted): RegressionMSR,2059,3,True,0.9852941176470588,1.0,0.009346107888159124
+f1_image,59,best baseline (shifted): RegressionMSR,59,3,False,0.9823529411764707,1.0,0.004902492695895092
+f1_image,59,library adjusted values,59,3,False,0.988235294117647,1.0,0.004365802589110795
+f1_image,60,hybrid (shifted),60,3,True,0.988235294117647,1.0,0.0017928423596964562
+f1_image,60,best baseline (shifted): RegressionMSR,1060,3,True,0.9852941176470588,1.0,0.0037633608940570522
+f1_image,60,best baseline (shifted): RegressionMSR,2060,3,True,0.988235294117647,1.0,0.0024664759440303973
+f1_image,60,best baseline (shifted): RegressionMSR,60,3,True,0.976470588235294,1.0,0.003347902575462189
+f1_image,60,library adjusted values,60,3,True,0.988235294117647,1.0,0.0017928423596964228
+f1_image,61,hybrid (shifted),61,3,True,0.9676470588235294,1.0,0.0006428590128758844
+f1_image,61,best baseline (shifted): RegressionMSR,1061,3,True,0.9941176470588234,1.0,0.0004190326976533901
+f1_image,61,best baseline (shifted): RegressionMSR,2061,3,True,0.9676470588235294,1.0,0.00055470309504436
+f1_image,61,best baseline (shifted): RegressionMSR,61,3,True,0.9735294117647059,1.0,0.00034242069996184794
+f1_image,61,library adjusted values,61,3,True,0.9676470588235294,1.0,0.0006428590128758885
+f1_image,62,hybrid (shifted),62,3,True,0.9676470588235294,1.0,0.0010202482264267563
+f1_image,62,best baseline (shifted): RegressionMSR,1062,3,True,0.988235294117647,1.0,0.0014189196366122402
+f1_image,62,best baseline (shifted): RegressionMSR,2062,3,True,0.9911764705882352,1.0,0.006162755928015462
+f1_image,62,best baseline (shifted): RegressionMSR,62,3,True,0.8941176470588235,1.0,0.002538898223600766
+f1_image,62,library adjusted values,62,3,True,0.9676470588235294,1.0,0.001020248226426755
+f1_image,63,hybrid (shifted),63,3,True,0.9264705882352942,1.0,0.002898444974199467
+f1_image,63,best baseline (shifted): RegressionMSR,1063,3,True,0.961764705882353,1.0,0.0030466632193407667
+f1_image,63,best baseline (shifted): RegressionMSR,2063,3,True,0.9705882352941176,1.0,0.002638370515620022
+f1_image,63,best baseline (shifted): RegressionMSR,63,3,True,0.9823529411764707,1.0,0.00210302751781839
+f1_image,63,library adjusted values,63,3,True,0.9264705882352942,1.0,0.002898444974199422
+f1_image,64,hybrid (shifted),64,3,True,0.9970588235294118,1.0,0.0008413928260015751
+f1_image,64,best baseline (shifted): RegressionMSR,1064,3,True,0.988235294117647,1.0,0.0031815082078632683
+f1_image,64,best baseline (shifted): RegressionMSR,2064,3,True,0.9911764705882352,1.0,0.002271522467871145
+f1_image,64,best baseline (shifted): RegressionMSR,64,3,True,0.9794117647058824,1.0,0.0026213965272558985
+f1_image,64,library adjusted values,64,3,True,0.9970588235294118,1.0,0.000841392826001554
+f1_image,65,hybrid (shifted),65,3,True,0.988235294117647,1.0,0.003902325810315624
+f1_image,65,best baseline (shifted): RegressionMSR,1065,3,True,0.9911764705882352,1.0,0.0037026153823810364
+f1_image,65,best baseline (shifted): RegressionMSR,2065,3,True,0.988235294117647,1.0,0.004872273829536741
+f1_image,65,best baseline (shifted): RegressionMSR,65,3,True,0.9911764705882352,1.0,0.005168642192121048
+f1_image,65,library adjusted values,65,3,True,0.988235294117647,1.0,0.0039023258103156166
+f1_image,66,hybrid (shifted),66,3,True,0.9941176470588234,1.0,0.0020809107563505213
+f1_image,66,best baseline (shifted): RegressionMSR,1066,3,True,0.9852941176470588,1.0,0.005115142917787323
+f1_image,66,best baseline (shifted): RegressionMSR,2066,3,True,0.9558823529411766,1.0,0.004463180974912766
+f1_image,66,best baseline (shifted): RegressionMSR,66,3,True,0.9941176470588234,1.0,0.0025439331370628064
+f1_image,66,library adjusted values,66,3,True,0.9941176470588234,1.0,0.0020809107563505135
+f1_image,67,hybrid (shifted),67,3,True,0.9970588235294118,1.0,0.0009968557214805032
+f1_image,67,best baseline (shifted): RegressionMSR,1067,3,True,0.9970588235294118,1.0,0.0015102906220026042
+f1_image,67,best baseline (shifted): RegressionMSR,2067,3,True,0.9852941176470588,1.0,0.0020532914576733897
+f1_image,67,best baseline (shifted): RegressionMSR,67,3,True,0.988235294117647,1.0,0.003424462124984392
+f1_image,67,library adjusted values,67,3,True,0.9970588235294118,1.0,0.0009968557214805104
+f1_image,68,hybrid (shifted),68,2,True,0.9852941176470588,1.0,0.002041421294108374
+f1_image,68,best baseline (shifted): RegressionMSR,1068,2,True,0.9794117647058824,1.0,0.004288958779221167
+f1_image,68,best baseline (shifted): RegressionMSR,2068,2,True,0.95,1.0,0.004200801055385077
+f1_image,68,best baseline (shifted): RegressionMSR,68,3,True,0.9823529411764707,1.0,0.002550224781872684
+f1_image,68,library adjusted values,68,2,True,0.9852941176470588,1.0,0.0020414212941083586
+f1_image,69,hybrid (shifted),69,2,True,0.9852941176470588,1.0,0.004267530850874032
+f1_image,69,best baseline (shifted): RegressionMSR,1069,2,True,0.988235294117647,1.0,0.009564252054182008
+f1_image,69,best baseline (shifted): RegressionMSR,2069,3,True,0.9852941176470588,1.0,0.013907380834205564
+f1_image,69,best baseline (shifted): RegressionMSR,69,3,True,0.9941176470588234,1.0,0.006990066243976252
+f1_image,69,library adjusted values,69,2,True,0.9852941176470588,1.0,0.004267530850874047
+f1_image,70,hybrid (shifted),70,3,True,0.9147058823529413,1.0,0.004890203835221887
+f1_image,70,best baseline (shifted): RegressionMSR,1070,3,True,0.9970588235294118,1.0,0.003018794579843498
+f1_image,70,best baseline (shifted): RegressionMSR,2070,3,True,0.9852941176470588,1.0,0.00749633873767253
+f1_image,70,best baseline (shifted): RegressionMSR,70,3,True,0.9794117647058824,1.0,0.006016177712051425
+f1_image,70,library adjusted values,70,3,True,0.9147058823529413,1.0,0.004890203835221881
+f1_image,71,hybrid (shifted),71,3,True,0.9735294117647059,1.0,0.00791176232381933
+f1_image,71,best baseline (shifted): RegressionMSR,1071,3,True,0.9794117647058824,1.0,0.0077717991418681884
+f1_image,71,best baseline (shifted): RegressionMSR,2071,3,True,0.9647058823529412,1.0,0.01721159801990953
+f1_image,71,best baseline (shifted): RegressionMSR,71,3,True,0.9676470588235294,1.0,0.03235867672865734
+f1_image,71,library adjusted values,71,3,True,0.9735294117647059,1.0,0.007911762323819349
+f1_image,72,hybrid (shifted),72,3,True,0.9970588235294118,1.0,0.0033984013686579667
+f1_image,72,best baseline (shifted): RegressionMSR,1072,3,True,0.9823529411764707,1.0,0.004430755171945793
+f1_image,72,best baseline (shifted): RegressionMSR,2072,3,True,0.9970588235294118,1.0,0.004680800171226726
+f1_image,72,best baseline (shifted): RegressionMSR,72,3,True,0.9911764705882352,1.0,0.0044419054682138595
+f1_image,72,library adjusted values,72,3,True,0.9970588235294118,1.0,0.0033984013686579693
+f1_image,73,hybrid (shifted),73,3,True,0.9970588235294118,1.0,0.001704069590358416
+f1_image,73,best baseline (shifted): RegressionMSR,1073,2,True,0.9705882352941176,1.0,0.019677287339769096
+f1_image,73,best baseline (shifted): RegressionMSR,2073,2,True,0.9941176470588234,1.0,0.023040543232238034
+f1_image,73,best baseline (shifted): RegressionMSR,73,3,True,0.9911764705882352,1.0,0.019077649459681104
+f1_image,73,library adjusted values,73,3,True,0.9970588235294118,1.0,0.0017040695903584448
+f1_image,74,hybrid (shifted),74,3,False,0.976470588235294,1.0,0.006246134909385584
+f1_image,74,best baseline (shifted): RegressionMSR,1074,3,False,0.9794117647058824,1.0,0.005463940065941666
+f1_image,74,best baseline (shifted): RegressionMSR,2074,3,True,0.9735294117647059,1.0,0.004910654299963218
+f1_image,74,best baseline (shifted): RegressionMSR,74,3,True,0.9794117647058824,1.0,0.008064116591678766
+f1_image,74,library adjusted values,74,3,False,0.976470588235294,1.0,0.006246134909385601
+f1_image,75,hybrid (shifted),75,3,True,0.988235294117647,1.0,0.004326459990810302
+f1_image,75,best baseline (shifted): RegressionMSR,1075,3,True,0.9735294117647059,1.0,0.010456910619554467
+f1_image,75,best baseline (shifted): RegressionMSR,2075,3,True,0.9705882352941176,1.0,0.014222779524593294
+f1_image,75,best baseline (shifted): RegressionMSR,75,3,True,0.988235294117647,1.0,0.006560246900032438
+f1_image,75,library adjusted values,75,3,True,0.988235294117647,1.0,0.00432645999081023
+f1_image,76,hybrid (shifted),76,3,True,0.9970588235294118,1.0,0.000249317701051312
+f1_image,76,best baseline (shifted): RegressionMSR,1076,3,True,0.9852941176470588,1.0,0.0011215764081816397
+f1_image,76,best baseline (shifted): RegressionMSR,2076,3,True,0.9911764705882352,1.0,0.001195061555683936
+f1_image,76,best baseline (shifted): RegressionMSR,76,3,True,0.9794117647058824,1.0,0.004387505287749884
+f1_image,76,library adjusted values,76,3,True,0.9970588235294118,1.0,0.0002493177010513118
+f1_image,77,hybrid (shifted),77,3,True,0.9852941176470588,1.0,0.004270675159545543
+f1_image,77,best baseline (shifted): RegressionMSR,1077,3,True,0.9852941176470588,1.0,0.007411720547936565
+f1_image,77,best baseline (shifted): RegressionMSR,2077,3,False,0.9676470588235294,1.0,0.007662878340558918
+f1_image,77,best baseline (shifted): RegressionMSR,77,3,True,0.9735294117647059,1.0,0.0072879846720799585
+f1_image,77,library adjusted values,77,3,True,0.9852941176470588,1.0,0.0042706751595455806
+f1_image,78,hybrid (shifted),78,3,True,0.9911764705882352,1.0,0.00235928027047231
+f1_image,78,best baseline (shifted): RegressionMSR,1078,3,True,0.9941176470588234,1.0,0.019521811889153962
+f1_image,78,best baseline (shifted): RegressionMSR,2078,3,True,0.9970588235294118,1.0,0.015338195116299436
+f1_image,78,best baseline (shifted): RegressionMSR,78,3,True,0.976470588235294,1.0,0.024234896403394924
+f1_image,78,library adjusted values,78,3,True,0.9911764705882352,1.0,0.0023592802704722926
+f1_image,79,hybrid (shifted),79,3,False,0.9823529411764707,1.0,0.00820986694864564
+f1_image,79,best baseline (shifted): RegressionMSR,1079,3,True,0.9735294117647059,1.0,0.008114375356958674
+f1_image,79,best baseline (shifted): RegressionMSR,2079,3,True,0.9705882352941176,1.0,0.008777911041061204
+f1_image,79,best baseline (shifted): RegressionMSR,79,3,False,0.9705882352941176,1.0,0.011495942220208203
+f1_image,79,library adjusted values,79,3,False,0.9823529411764707,1.0,0.008209866948645705
+f1_image,80,hybrid (shifted),80,3,True,0.9735294117647059,1.0,0.006339296247840833
+f1_image,80,best baseline (shifted): RegressionMSR,1080,2,True,0.976470588235294,1.0,0.004183264012989287
+f1_image,80,best baseline (shifted): RegressionMSR,2080,2,True,0.9411764705882352,1.0,0.010459880935595552
+f1_image,80,best baseline (shifted): RegressionMSR,80,2,True,0.9676470588235294,1.0,0.009829417797289235
+f1_image,80,library adjusted values,80,3,True,0.9735294117647059,1.0,0.006339296247840931
+f1_image,81,hybrid (shifted),81,3,True,0.9970588235294118,1.0,0.000622166170024736
+f1_image,81,best baseline (shifted): RegressionMSR,1081,2,True,0.9794117647058824,1.0,0.007255266538014577
+f1_image,81,best baseline (shifted): RegressionMSR,2081,3,True,0.9735294117647059,1.0,0.004360014921314225
+f1_image,81,best baseline (shifted): RegressionMSR,81,2,True,0.976470588235294,1.0,0.005997767207431767
+f1_image,81,library adjusted values,81,3,True,0.9970588235294118,1.0,0.0006221661700247571
+f1_image,82,hybrid (shifted),82,3,True,0.988235294117647,1.0,0.00046864172523753187
+f1_image,82,best baseline (shifted): RegressionMSR,1082,3,True,0.976470588235294,1.0,0.0011718432202440798
+f1_image,82,best baseline (shifted): RegressionMSR,2082,3,True,0.988235294117647,1.0,0.001379038647442603
+f1_image,82,best baseline (shifted): RegressionMSR,82,3,True,0.9323529411764706,1.0,0.0035559450310169716
+f1_image,82,library adjusted values,82,3,True,0.988235294117647,1.0,0.00046864172523751176
+f1_image,83,hybrid (shifted),83,3,True,0.988235294117647,1.0,0.0003552000686261136
+f1_image,83,best baseline (shifted): RegressionMSR,1083,3,True,0.9705882352941176,1.0,0.0011316416545664911
+f1_image,83,best baseline (shifted): RegressionMSR,2083,3,True,0.9705882352941176,1.0,0.001811654878074078
+f1_image,83,best baseline (shifted): RegressionMSR,83,3,True,0.9970588235294118,1.0,0.0019371577245157925
+f1_image,83,library adjusted values,83,3,True,0.988235294117647,1.0,0.00035520006862611056
+f1_image,84,hybrid (shifted),84,3,True,0.9705882352941176,1.0,0.0015520689544257196
+f1_image,84,best baseline (shifted): RegressionMSR,1084,3,True,0.9441176470588234,1.0,0.00098381349265563
+f1_image,84,best baseline (shifted): RegressionMSR,2084,2,True,0.9794117647058824,1.0,0.0013078883955985798
+f1_image,84,best baseline (shifted): RegressionMSR,84,3,True,0.9794117647058824,1.0,0.002202206391489804
+f1_image,84,library adjusted values,84,3,True,0.9705882352941176,1.0,0.0015520689544257457
+f1_image,85,hybrid (shifted),85,3,True,0.9823529411764707,1.0,0.004621739091753257
+f1_image,85,best baseline (shifted): RegressionMSR,1085,3,True,0.9705882352941176,1.0,0.029264379571606356
+f1_image,85,best baseline (shifted): RegressionMSR,2085,3,True,0.9794117647058824,1.0,0.013138643204810507
+f1_image,85,best baseline (shifted): RegressionMSR,85,3,True,0.9970588235294118,1.0,0.023253297544058433
+f1_image,85,library adjusted values,85,3,True,0.9823529411764707,1.0,0.004621739091753316
+f1_image,86,hybrid (shifted),86,3,True,0.976470588235294,1.0,0.0037128855873028947
+f1_image,86,best baseline (shifted): RegressionMSR,1086,2,True,0.9852941176470588,1.0,0.003255168149613092
+f1_image,86,best baseline (shifted): RegressionMSR,2086,3,True,0.988235294117647,1.0,0.0022471201368716902
+f1_image,86,best baseline (shifted): RegressionMSR,86,3,True,0.988235294117647,1.0,0.003746217804205376
+f1_image,86,library adjusted values,86,3,True,0.976470588235294,1.0,0.003712885587302857
+f1_image,87,hybrid (shifted),87,3,True,0.9911764705882352,1.0,0.0021973854464561416
+f1_image,87,best baseline (shifted): RegressionMSR,1087,3,True,0.9941176470588234,1.0,0.002833869374700513
+f1_image,87,best baseline (shifted): RegressionMSR,2087,3,True,0.9823529411764707,1.0,0.003096168442144642
+f1_image,87,best baseline (shifted): RegressionMSR,87,3,True,0.976470588235294,1.0,0.0035136492999578973
+f1_image,87,library adjusted values,87,3,True,0.9911764705882352,1.0,0.0021973854464561334
+f1_image,88,hybrid (shifted),88,3,True,0.9911764705882352,1.0,0.0011459432228441433
+f1_image,88,best baseline (shifted): RegressionMSR,1088,2,True,0.9941176470588234,1.0,0.0006383093945255299
+f1_image,88,best baseline (shifted): RegressionMSR,2088,3,True,0.9911764705882352,1.0,0.0020531764665644016
+f1_image,88,best baseline (shifted): RegressionMSR,88,3,True,0.9970588235294118,1.0,0.0008997882917250287
+f1_image,88,library adjusted values,88,3,True,0.9911764705882352,1.0,0.0011459432228441435
+f1_image,89,hybrid (shifted),89,3,True,0.976470588235294,1.0,0.00038379341095525594
+f1_image,89,best baseline (shifted): RegressionMSR,1089,3,True,0.9441176470588234,1.0,0.0016096014677409514
+f1_image,89,best baseline (shifted): RegressionMSR,2089,3,True,0.888235294117647,1.0,0.0016483064390962906
+f1_image,89,best baseline (shifted): RegressionMSR,89,3,True,0.9235294117647058,1.0,0.0017954776845473042
+f1_image,89,library adjusted values,89,3,True,0.976470588235294,1.0,0.000383793410955256
+f1_text,30,hybrid (shifted),30,3,True,0.9736263736263736,1.0,0.0008361909213258135
+f1_text,30,best baseline (shifted): OddSHAP-eta5,1030,3,True,0.9516483516483516,1.0,0.004165772528429124
+f1_text,30,best baseline (shifted): OddSHAP-eta5,2030,3,True,0.9076923076923077,1.0,0.005157272081956978
+f1_text,30,best baseline (shifted): OddSHAP-eta5,30,3,True,0.9516483516483516,1.0,0.00455733014326221
+f1_text,30,library adjusted values,30,3,True,0.9736263736263736,1.0,0.0008361909213258135
+f1_text,31,hybrid (shifted),31,3,True,0.9956043956043955,1.0,0.000801774107481046
+f1_text,31,best baseline (shifted): OddSHAP-eta5,1031,3,True,0.9868131868131869,1.0,0.0036979215720079287
+f1_text,31,best baseline (shifted): OddSHAP-eta5,2031,3,True,0.9648351648351648,1.0,0.006328315249271023
+f1_text,31,best baseline (shifted): OddSHAP-eta5,31,2,True,0.9780219780219781,1.0,0.0068158679626163345
+f1_text,31,library adjusted values,31,3,True,0.9956043956043955,1.0,0.000801774107481046
+f1_text,32,hybrid (shifted),32,3,True,1.0,1.0,0.00168008393658239
+f1_text,32,best baseline (shifted): OddSHAP-eta5,1032,3,True,0.9824175824175824,1.0,0.0021758896228914835
+f1_text,32,best baseline (shifted): OddSHAP-eta5,2032,2,True,0.9868131868131869,1.0,0.005852120239101659
+f1_text,32,best baseline (shifted): OddSHAP-eta5,32,2,True,0.9868131868131869,1.0,0.002617743176558155
+f1_text,32,library adjusted values,32,3,True,1.0,1.0,0.00168008393658239
+f1_text,33,hybrid (shifted),33,3,True,0.9824175824175824,1.0,0.000806189211814692
+f1_text,33,best baseline (shifted): OddSHAP-eta5,1033,3,True,0.9604395604395607,1.0,0.013925587216255557
+f1_text,33,best baseline (shifted): OddSHAP-eta5,2033,3,True,0.9472527472527472,1.0,0.009765774579646962
+f1_text,33,best baseline (shifted): OddSHAP-eta5,33,3,True,0.9736263736263736,1.0,0.007861267546011757
+f1_text,33,library adjusted values,33,3,True,0.9824175824175824,1.0,0.000806189211814692
+f1_text,34,hybrid (shifted),34,3,True,1.0,1.0,0.0001430503114263666
+f1_text,34,best baseline (shifted): OddSHAP-eta5,1034,3,True,0.9648351648351648,1.0,0.0005691493571011187
+f1_text,34,best baseline (shifted): OddSHAP-eta5,2034,3,True,0.9384615384615385,1.0,0.0007237281232545601
+f1_text,34,best baseline (shifted): OddSHAP-eta5,34,3,True,0.9692307692307693,1.0,0.0007402106103548198
+f1_text,34,library adjusted values,34,3,True,1.0,1.0,0.0001430503114263666
+f1_text,35,hybrid (shifted),35,3,True,0.9912087912087912,1.0,0.00011693771231395195
+f1_text,35,best baseline (shifted): OddSHAP-eta5,1035,3,True,0.9824175824175824,1.0,0.0009886120220210925
+f1_text,35,best baseline (shifted): OddSHAP-eta5,2035,3,True,0.9956043956043955,1.0,0.0008196580253208214
+f1_text,35,best baseline (shifted): OddSHAP-eta5,35,3,True,0.9912087912087912,1.0,0.0006791632996501379
+f1_text,35,library adjusted values,35,3,True,0.9912087912087912,1.0,0.00011693771231395195
+f1_text,36,hybrid (shifted),36,3,True,1.0,1.0,0.001238462381221688
+f1_text,36,best baseline (shifted): OddSHAP-eta5,1036,3,True,0.9692307692307693,1.0,0.0068704663461884264
+f1_text,36,best baseline (shifted): OddSHAP-eta5,2036,3,True,0.9780219780219781,1.0,0.014044360536224957
+f1_text,36,best baseline (shifted): OddSHAP-eta5,36,3,True,0.9780219780219781,1.0,0.0037774119674827446
+f1_text,36,library adjusted values,36,3,True,1.0,1.0,0.001238462381221688
+f1_text,37,hybrid (shifted),37,3,True,0.9956043956043955,1.0,0.0003193469735547839
+f1_text,37,best baseline (shifted): OddSHAP-eta5,1037,3,True,0.9780219780219781,1.0,0.004775292173404344
+f1_text,37,best baseline (shifted): OddSHAP-eta5,2037,3,True,0.9912087912087912,1.0,0.0048778087373057034
+f1_text,37,best baseline (shifted): OddSHAP-eta5,37,3,True,0.9912087912087912,1.0,0.0035446284301879722
+f1_text,37,library adjusted values,37,3,True,0.9956043956043955,1.0,0.0003193469735547839
+f1_text,38,hybrid (shifted),38,3,True,0.9956043956043955,1.0,0.001277376006350771
+f1_text,38,best baseline (shifted): OddSHAP-eta5,1038,3,True,0.9868131868131869,1.0,0.005887668601913234
+f1_text,38,best baseline (shifted): OddSHAP-eta5,2038,3,True,0.9736263736263736,1.0,0.005529892271727748
+f1_text,38,best baseline (shifted): OddSHAP-eta5,38,3,True,0.9912087912087912,1.0,0.005272308418982928
+f1_text,38,library adjusted values,38,3,True,0.9956043956043955,1.0,0.001277376006350771
+f1_text,39,hybrid (shifted),39,3,True,0.9868131868131869,1.0,0.0001935923040223411
+f1_text,39,best baseline (shifted): OddSHAP-eta5,1039,3,True,0.9472527472527472,1.0,0.0013993821006456674
+f1_text,39,best baseline (shifted): OddSHAP-eta5,2039,3,True,0.9736263736263736,1.0,0.0019996923642335664
+f1_text,39,best baseline (shifted): OddSHAP-eta5,39,2,True,0.9252747252747253,1.0,0.0024293811736823745
+f1_text,39,library adjusted values,39,3,True,0.9868131868131869,1.0,0.0001935923040223411
+f1_text,40,hybrid (shifted),40,3,True,0.9868131868131869,1.0,0.0003044416952375587
+f1_text,40,best baseline (shifted): OddSHAP-eta5,1040,3,True,0.9780219780219781,1.0,0.003888352251791104
+f1_text,40,best baseline (shifted): OddSHAP-eta5,2040,3,True,0.9868131868131869,1.0,0.0009437313359413214
+f1_text,40,best baseline (shifted): OddSHAP-eta5,40,2,True,0.956043956043956,1.0,0.004598175979561146
+f1_text,40,library adjusted values,40,3,True,0.9868131868131869,1.0,0.0003044416952375587
+f1_text,41,hybrid (shifted),41,3,True,0.9956043956043955,1.0,0.0003132428508475229
+f1_text,41,best baseline (shifted): OddSHAP-eta5,1041,3,True,0.9956043956043955,1.0,0.0025744626377874574
+f1_text,41,best baseline (shifted): OddSHAP-eta5,2041,3,True,0.9692307692307693,1.0,0.0042981398153866665
+f1_text,41,best baseline (shifted): OddSHAP-eta5,41,3,True,0.9868131868131869,1.0,0.007184599187109392
+f1_text,41,library adjusted values,41,3,True,0.9956043956043955,1.0,0.0003132428508475229
+f1_text,42,hybrid (shifted),42,3,True,0.9780219780219781,1.0,0.00015912849857573617
+f1_text,42,best baseline (shifted): OddSHAP-eta5,1042,3,True,0.9736263736263736,1.0,0.0004855413568969602
+f1_text,42,best baseline (shifted): OddSHAP-eta5,2042,3,True,0.9472527472527472,1.0,0.001427074530800889
+f1_text,42,best baseline (shifted): OddSHAP-eta5,42,3,True,0.9824175824175824,1.0,0.0005497894149819629
+f1_text,42,library adjusted values,42,3,True,0.9780219780219781,1.0,0.00015912849857573617
+f1_text,43,hybrid (shifted),43,3,True,0.9956043956043955,1.0,0.0007658587656632197
+f1_text,43,best baseline (shifted): OddSHAP-eta5,1043,3,True,0.9736263736263736,1.0,0.004427848350779992
+f1_text,43,best baseline (shifted): OddSHAP-eta5,2043,3,True,0.9780219780219781,1.0,0.004339577203979419
+f1_text,43,best baseline (shifted): OddSHAP-eta5,43,3,True,0.9736263736263736,1.0,0.011435192889770506
+f1_text,43,library adjusted values,43,3,True,0.9956043956043955,1.0,0.0007658587656632197
+f1_text,44,hybrid (shifted),44,3,True,0.9824175824175824,1.0,0.0003975173268025829
+f1_text,44,best baseline (shifted): OddSHAP-eta5,1044,2,True,0.9780219780219781,1.0,0.001605290115816529
+f1_text,44,best baseline (shifted): OddSHAP-eta5,2044,2,True,0.9868131868131869,1.0,0.002279307967538317
+f1_text,44,best baseline (shifted): OddSHAP-eta5,44,2,True,0.9956043956043955,1.0,0.0017939693064863657
+f1_text,44,library adjusted values,44,3,True,0.9824175824175824,1.0,0.0003975173268025829
+f1_text,45,hybrid (shifted),45,3,True,0.9912087912087912,1.0,0.0005646954578330952
+f1_text,45,best baseline (shifted): OddSHAP-eta5,1045,3,True,0.9912087912087912,1.0,0.009765032908261901
+f1_text,45,best baseline (shifted): OddSHAP-eta5,2045,3,True,0.9956043956043955,1.0,0.00834941363020778
+f1_text,45,best baseline (shifted): OddSHAP-eta5,45,3,True,0.9956043956043955,1.0,0.0027137149715283273
+f1_text,45,library adjusted values,45,3,True,0.9912087912087912,1.0,0.0005646954578330952
+f1_text,46,hybrid (shifted),46,3,True,1.0,1.0,0.00022427823777619306
+f1_text,46,best baseline (shifted): OddSHAP-eta5,1046,3,True,0.9912087912087912,1.0,0.0012534959435452453
+f1_text,46,best baseline (shifted): OddSHAP-eta5,2046,3,True,0.9912087912087912,1.0,0.0005302184720949633
+f1_text,46,best baseline (shifted): OddSHAP-eta5,46,3,True,0.9912087912087912,1.0,0.0008379008968073041
+f1_text,46,library adjusted values,46,3,True,1.0,1.0,0.00022427823777619306
+f1_text,47,hybrid (shifted),47,3,True,0.9912087912087912,1.0,0.00020697404001261013
+f1_text,47,best baseline (shifted): OddSHAP-eta5,1047,3,True,0.9956043956043955,1.0,0.0005216833675134181
+f1_text,47,best baseline (shifted): OddSHAP-eta5,2047,3,True,0.9824175824175824,1.0,0.0005341733712919339
+f1_text,47,best baseline (shifted): OddSHAP-eta5,47,3,True,0.9956043956043955,1.0,0.0012718270183638325
+f1_text,47,library adjusted values,47,3,True,0.9912087912087912,1.0,0.00020697404001261013
+f1_text,48,hybrid (shifted),48,3,True,1.0,1.0,0.0006672823700229676
+f1_text,48,best baseline (shifted): OddSHAP-eta5,1048,3,True,0.9956043956043955,1.0,0.0012711630178974022
+f1_text,48,best baseline (shifted): OddSHAP-eta5,2048,3,True,0.9868131868131869,1.0,0.0015099550720795957
+f1_text,48,best baseline (shifted): OddSHAP-eta5,48,3,True,0.9912087912087912,1.0,0.002633508599309672
+f1_text,48,library adjusted values,48,3,True,1.0,1.0,0.0006672823700229676
+f1_text,49,hybrid (shifted),49,3,True,0.9912087912087912,1.0,0.0012140860667776451
+f1_text,49,best baseline (shifted): OddSHAP-eta5,1049,3,True,0.9956043956043955,1.0,0.0031107336238296833
+f1_text,49,best baseline (shifted): OddSHAP-eta5,2049,3,True,0.9956043956043955,1.0,0.007207060680917829
+f1_text,49,best baseline (shifted): OddSHAP-eta5,49,3,True,1.0,1.0,0.0025021362516063936
+f1_text,49,library adjusted values,49,3,True,0.9912087912087912,1.0,0.0012140860667776451
+f1_text,50,hybrid (shifted),50,3,True,1.0,1.0,0.00040425843586233614
+f1_text,50,best baseline (shifted): OddSHAP-eta5,1050,3,True,1.0,1.0,0.001884060674803123
+f1_text,50,best baseline (shifted): OddSHAP-eta5,2050,3,True,0.9912087912087912,1.0,0.004158256959010231
+f1_text,50,best baseline (shifted): OddSHAP-eta5,50,3,True,0.9956043956043955,1.0,0.0016359470363263222
+f1_text,50,library adjusted values,50,3,True,1.0,1.0,0.00040425843586233614
+f1_text,51,hybrid (shifted),51,3,True,1.0,1.0,0.0010609727712001498
+f1_text,51,best baseline (shifted): OddSHAP-eta5,1051,3,True,1.0,1.0,0.003462225845709063
+f1_text,51,best baseline (shifted): OddSHAP-eta5,2051,3,True,0.9868131868131869,1.0,0.008713467848328762
+f1_text,51,best baseline (shifted): OddSHAP-eta5,51,3,True,1.0,1.0,0.004725789140559625
+f1_text,51,library adjusted values,51,3,True,1.0,1.0,0.0010609727712001498
+f1_text,52,hybrid (shifted),52,3,True,0.9780219780219781,1.0,0.0007565749840694305
+f1_text,52,best baseline (shifted): OddSHAP-eta5,1052,3,True,0.9604395604395607,1.0,0.0038457975290852042
+f1_text,52,best baseline (shifted): OddSHAP-eta5,2052,3,True,0.9868131868131869,1.0,0.001805317136966264
+f1_text,52,best baseline (shifted): OddSHAP-eta5,52,3,True,0.9736263736263736,1.0,0.0014727452798331633
+f1_text,52,library adjusted values,52,3,True,0.9780219780219781,1.0,0.0007565749840694305
+f1_text,53,hybrid (shifted),53,3,True,0.9956043956043955,1.0,0.0005569024698643673
+f1_text,53,best baseline (shifted): OddSHAP-eta5,1053,3,True,0.9824175824175824,1.0,0.005329056860417406
+f1_text,53,best baseline (shifted): OddSHAP-eta5,2053,3,True,0.9824175824175824,1.0,0.005669604552734098
+f1_text,53,best baseline (shifted): OddSHAP-eta5,53,3,True,0.9648351648351648,1.0,0.007157021428142563
+f1_text,53,library adjusted values,53,3,True,0.9956043956043955,1.0,0.0005569024698643673
+f1_text,54,hybrid (shifted),54,3,True,0.9956043956043955,1.0,8.834455807330701e-05
+f1_text,54,best baseline (shifted): OddSHAP-eta5,1054,3,True,0.9648351648351648,1.0,0.0008989982859771712
+f1_text,54,best baseline (shifted): OddSHAP-eta5,2054,3,True,0.9956043956043955,1.0,0.0005253383277996178
+f1_text,54,best baseline (shifted): OddSHAP-eta5,54,3,True,0.9824175824175824,1.0,0.0006847054884569429
+f1_text,54,library adjusted values,54,3,True,0.9956043956043955,1.0,8.834455807330701e-05
+f1_text,55,hybrid (shifted),55,3,True,1.0,1.0,0.00042655177654550466
+f1_text,55,best baseline (shifted): OddSHAP-eta5,1055,2,True,0.9868131868131869,1.0,0.0031593146688530522
+f1_text,55,best baseline (shifted): OddSHAP-eta5,2055,2,True,0.9956043956043955,1.0,0.0020218810511467345
+f1_text,55,best baseline (shifted): OddSHAP-eta5,55,3,True,0.9956043956043955,1.0,0.005234434217190147
+f1_text,55,library adjusted values,55,3,True,1.0,1.0,0.00042655177654550466
+f1_text,56,hybrid (shifted),56,3,True,0.9472527472527472,1.0,0.002545285963741655
+f1_text,56,best baseline (shifted): OddSHAP-eta5,1056,2,True,0.956043956043956,1.0,0.008086165917621655
+f1_text,56,best baseline (shifted): OddSHAP-eta5,2056,3,True,0.9120879120879121,1.0,0.010719344915399736
+f1_text,56,best baseline (shifted): OddSHAP-eta5,56,2,True,0.9208791208791209,1.0,0.009282452282201993
+f1_text,56,library adjusted values,56,3,True,0.9472527472527472,1.0,0.002545285963741655
+f1_text,57,hybrid (shifted),57,3,True,0.9868131868131869,1.0,0.0007601295723674688
+f1_text,57,best baseline (shifted): OddSHAP-eta5,1057,3,True,0.956043956043956,1.0,0.007909144554899309
+f1_text,57,best baseline (shifted): OddSHAP-eta5,2057,3,True,0.9648351648351648,1.0,0.007921625116633907
+f1_text,57,best baseline (shifted): OddSHAP-eta5,57,3,True,0.9868131868131869,1.0,0.005510842102478674
+f1_text,57,library adjusted values,57,3,True,0.9868131868131869,1.0,0.0007601295723674688
+f1_text,58,hybrid (shifted),58,3,True,1.0,1.0,0.0005154059586593024
+f1_text,58,best baseline (shifted): OddSHAP-eta5,1058,3,True,0.9912087912087912,1.0,0.002192427252736348
+f1_text,58,best baseline (shifted): OddSHAP-eta5,2058,3,True,0.9912087912087912,1.0,0.0009574774406919004
+f1_text,58,best baseline (shifted): OddSHAP-eta5,58,3,True,0.9912087912087912,1.0,0.004985536569656852
+f1_text,58,library adjusted values,58,3,True,1.0,1.0,0.0005154059586593024
+f1_text,59,hybrid (shifted),59,3,True,1.0,1.0,0.0006465900147046793
+f1_text,59,best baseline (shifted): OddSHAP-eta5,1059,3,False,0.9956043956043955,1.0,0.0045026530450489035
+f1_text,59,best baseline (shifted): OddSHAP-eta5,2059,3,False,1.0,1.0,0.002754675156028179
+f1_text,59,best baseline (shifted): OddSHAP-eta5,59,2,False,0.9912087912087912,1.0,0.005849589078390361
+f1_text,59,library adjusted values,59,3,True,1.0,1.0,0.0006465900147046793

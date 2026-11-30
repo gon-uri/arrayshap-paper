@@ -1,0 +1,15 @@
+{
+ "part": "e2rows",
+ "passed": true,
+ "n_rows": 210,
+ "finished": "2026-11-14 01:47:06",
+ "versions": {
+  "python": "3.12.15",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "shapiq": "1.8.0",
+  "machine": "arm64",
+  "system": "Darwin"
+ },
+ "max_rel_diff": 2.8665958495821542e-11
+}

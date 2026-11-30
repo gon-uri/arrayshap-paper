@@ -1,0 +1,12 @@
+{
+ "passed": true,
+ "parts": {
+  "agreement": true,
+  "e2rows": true,
+  "large": true
+ },
+ "pending": [
+  "cluster: n=79 budgets 3241 and 6322 against forced gelsy (python validate.py --part cluster)"
+ ],
+ "written": "2026-11-14 01:51:32"
+}

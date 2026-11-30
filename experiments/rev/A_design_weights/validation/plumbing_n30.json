@@ -1,0 +1,54 @@
+{
+ "part": "plumbing_n30",
+ "passed": true,
+ "seconds": 132.1,
+ "n_comparisons": 5,
+ "records": [
+  {
+   "n": 30,
+   "budget": 2978,
+   "estimator": "KernelSHAP",
+   "rel": 0.0,
+   "tol": 1e-10,
+   "ok": true,
+   "all_evaluated": true
+  },
+  {
+   "n": 30,
+   "budget": 2978,
+   "estimator": "kADDSHAP-3",
+   "rel": 0.0,
+   "tol": 1e-10,
+   "ok": true,
+   "all_evaluated": true
+  },
+  {
+   "n": 30,
+   "budget": 2978,
+   "estimator": "OddSHAP",
+   "rel": 0.0,
+   "tol": 1e-10,
+   "ok": true,
+   "all_evaluated": true
+  },
+  {
+   "n": 30,
+   "budget": 2978,
+   "estimator": "OddSHAP-eta5",
+   "rel": 0.0,
+   "tol": 1e-10,
+   "ok": true,
+   "all_evaluated": true
+  },
+  {
+   "n": 30,
+   "budget": 2978,
+   "estimator": "PolySHAP-3",
+   "rel": 0.0,
+   "tol": 1e-10,
+   "ok": true,
+   "all_evaluated": true
+  }
+ ],
+ "date": "2026-11-14 02:16"
+}

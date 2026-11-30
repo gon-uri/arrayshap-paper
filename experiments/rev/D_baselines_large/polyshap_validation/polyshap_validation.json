@@ -1,0 +1,12 @@
+{
+ "passed": true,
+ "parts": {
+  "agreement": true,
+  "e2rows": true
+ },
+ "max_rel_diff": {
+  "agreement": 2.8522487869362073e-10,
+  "e2rows": 1.5444959977628514e-08
+ },
+ "written": "2026-11-14 02:07:38"
+}

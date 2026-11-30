@@ -1,0 +1,31 @@
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{0pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l c c c c c@{}}
+\toprule
+ & & & explanations & error ratio, & \\
+ & & \textbf{ArraySHAP} & with smaller & baseline/ & ArraySHAP's \\
+models & features & \textbf{better} & error & ArraySHAP & error (\%) \\
+\midrule
+boosted trees (depth 6), forests & 12--15 & \textbf{8 of 8} & 100\% & 24--49 & 0.012--0.052 \\
+boosted trees (depth 6), forests & 30--101 & \textbf{6 of 6} & 87--100\% & 47--686; ${\ge}10^9$ & exact--0.058 \\
+support-vector machines & 12--16 & \textbf{4 of 4} & 100\% & 43--800 & 0.011--0.050 \\
+support-vector machines & 30--101 & \textbf{3 of 3} & 100\% & 870--3{,}300 & 0.0019--0.015 \\
+neural networks, nearest neighbours & 12--16 & \textbf{8 of 8} & 100\% & 3.6--14 & 0.55--2.9 \\
+block-additive neural networks & 30--101 & \textbf{3 of 3} & 73--100\% & 2.8--14 & 0.087--0.59 \\
+text classifier, 60 sentences & 14 words & \textbf{1 of 1} & 100\% & 6.7 & 2.1 \\
+image classifier, 90 photographs & 16 regions & \textbf{1 of 1} & 91\% & 2.0 & 5.7 \\
+\bottomrule
+\end{tabular*}
+\par\smallskip\parbox{\linewidth}{\footnotesize
+Ranges are over the settings of a row. Better: by a 95\% bootstrap interval. Smaller error:
+the share of explanations on which ArraySHAP's error was the smaller. Error ratio: the best
+baseline's normalised squared error over ArraySHAP's, median of the per-explanation ratios; 100
+means a ten times smaller relative error. ArraySHAP's error: its median relative error. ${\ge}10^9$,
+exact: ArraySHAP was exact on 21 of 30 explanations.}
+\caption{ArraySHAP against the best of 13 sampling and regression estimators (12 from 79
+features on), chosen after the fact, where groups of five or more features interact and exact
+values are known. Every estimator runs at ArraySHAP's budget and is shifted
+(Algorithm~\ref{alg:hybrid}).}
+\label{tab:headline}
+\end{table}

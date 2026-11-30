@@ -1,0 +1,333 @@
+{
+ "part": "identities",
+ "passed": true,
+ "seconds": 6.4,
+ "n_comparisons": 36,
+ "records": [
+  {
+   "n": 12,
+   "seed": 0,
+   "weighting": "own",
+   "what": "KS vs K2 (shapiq)",
+   "rel": 2.902708321048577e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "n": 12,
+   "seed": 0,
+   "weighting": "own",
+   "what": "kernel order 1 (odd) vs order 2 (full)",
+   "rel": 1.600925156802771e-15,
+   "tol": 1e-08,
+   "ok": true
+  },
+  {
+   "n": 12,
+   "seed": 0,
+   "weighting": "strat",
+   "what": "KS vs K2 (shapiq)",
+   "rel": 1.4703929492664944e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "n": 12,
+   "seed": 0,
+   "weighting": "strat",
+   "what": "kernel order 1 (odd) vs order 2 (full)",
+   "rel": 1.6874659622176538e-15,
+   "tol": 1e-08,
+   "ok": true
+  },
+  {
+   "n": 12,
+   "seed": 0,
+   "weighting": "kernel",
+   "what": "KS vs K2 (shapiq)",
+   "rel": 2.8063004460185047e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "n": 12,
+   "seed": 0,
+   "weighting": "kernel",
+   "what": "kernel order 1 (odd) vs order 2 (full)",
+   "rel": 3.745589878350591e-15,
+   "tol": 1e-08,
+   "ok": true
+  },
+  {
+   "n": 12,
+   "seed": 7,
+   "weighting": "own",
+   "what": "KS vs K2 (shapiq)",
+   "rel": 3.052592526300079e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "n": 12,
+   "seed": 7,
+   "weighting": "own",
+   "what": "kernel order 1 (odd) vs order 2 (full)",
+   "rel": 1.525810128569044e-15,
+   "tol": 1e-08,
+   "ok": true
+  },
+  {
+   "n": 12,
+   "seed": 7,
+   "weighting": "strat",
+   "what": "KS vs K2 (shapiq)",
+   "rel": 1.1641109082864678e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "n": 12,
+   "seed": 7,
+   "weighting": "strat",
+   "what": "kernel order 1 (odd) vs order 2 (full)",
+   "rel": 1.2591338658954387e-15,
+   "tol": 1e-08,
+   "ok": true
+  },
+  {
+   "n": 12,
+   "seed": 7,
+   "weighting": "kernel",
+   "what": "KS vs K2 (shapiq)",
+   "rel": 3.597719519532208e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "n": 12,
+   "seed": 7,
+   "weighting": "kernel",
+   "what": "kernel order 1 (odd) vs order 2 (full)",
+   "rel": 3.1084633675614986e-15,
+   "tol": 1e-08,
+   "ok": true
+  },
+  {
+   "n": 14,
+   "seed": 0,
+   "weighting": "own",
+   "what": "KS vs K2 (shapiq)",
+   "rel": 3.0546207842426457e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "n": 14,
+   "seed": 0,
+   "weighting": "own",
+   "what": "kernel order 1 (odd) vs order 2 (full)",
+   "rel": 2.1716618265526076e-15,
+   "tol": 1e-08,
+   "ok": true
+  },
+  {
+   "n": 14,
+   "seed": 0,
+   "weighting": "strat",
+   "what": "KS vs K2 (shapiq)",
+   "rel": 5.006625991758578e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "n": 14,
+   "seed": 0,
+   "weighting": "strat",
+   "what": "kernel order 1 (odd) vs order 2 (full)",
+   "rel": 2.3233039295049107e-15,
+   "tol": 1e-08,
+   "ok": true
+  },
+  {
+   "n": 14,
+   "seed": 0,
+   "weighting": "kernel",
+   "what": "KS vs K2 (shapiq)",
+   "rel": 7.452880019455862e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "n": 14,
+   "seed": 0,
+   "weighting": "kernel",
+   "what": "kernel order 1 (odd) vs order 2 (full)",
+   "rel": 6.139880962237108e-15,
+   "tol": 1e-08,
+   "ok": true
+  },
+  {
+   "n": 14,
+   "seed": 7,
+   "weighting": "own",
+   "what": "KS vs K2 (shapiq)",
+   "rel": 1.1974466318890077e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "n": 14,
+   "seed": 7,
+   "weighting": "own",
+   "what": "kernel order 1 (odd) vs order 2 (full)",
+   "rel": 1.8699889985452912e-15,
+   "tol": 1e-08,
+   "ok": true
+  },
+  {
+   "n": 14,
+   "seed": 7,
+   "weighting": "strat",
+   "what": "KS vs K2 (shapiq)",
+   "rel": 2.8631195356969024e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "n": 14,
+   "seed": 7,
+   "weighting": "strat",
+   "what": "kernel order 1 (odd) vs order 2 (full)",
+   "rel": 2.503033082241812e-15,
+   "tol": 1e-08,
+   "ok": true
+  },
+  {
+   "n": 14,
+   "seed": 7,
+   "weighting": "kernel",
+   "what": "KS vs K2 (shapiq)",
+   "rel": 3.9097262744641126e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "n": 14,
+   "seed": 7,
+   "weighting": "kernel",
+   "what": "kernel order 1 (odd) vs order 2 (full)",
+   "rel": 4.5554832142078825e-15,
+   "tol": 1e-08,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "seed": 0,
+   "weighting": "own",
+   "what": "KS vs K2 (shapiq)",
+   "rel": 6.051694802556305e-08,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "seed": 0,
+   "weighting": "own",
+   "what": "kernel order 1 (odd) vs order 2 (full)",
+   "rel": 1.5459474149665463e-15,
+   "tol": 1e-08,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "seed": 0,
+   "weighting": "strat",
+   "what": "KS vs K2 (shapiq)",
+   "rel": 1.3138895253987315e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "seed": 0,
+   "weighting": "strat",
+   "what": "kernel order 1 (odd) vs order 2 (full)",
+   "rel": 3.4833335334919787e-15,
+   "tol": 1e-08,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "seed": 0,
+   "weighting": "kernel",
+   "what": "KS vs K2 (shapiq)",
+   "rel": 9.443015898736811e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "seed": 0,
+   "weighting": "kernel",
+   "what": "kernel order 1 (odd) vs order 2 (full)",
+   "rel": 5.201589954139033e-15,
+   "tol": 1e-08,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "seed": 7,
+   "weighting": "own",
+   "what": "KS vs K2 (shapiq)",
+   "rel": 4.842330556307203e-08,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "seed": 7,
+   "weighting": "own",
+   "what": "kernel order 1 (odd) vs order 2 (full)",
+   "rel": 1.6886548272868348e-15,
+   "tol": 1e-08,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "seed": 7,
+   "weighting": "strat",
+   "what": "KS vs K2 (shapiq)",
+   "rel": 2.4006142195646374e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "seed": 7,
+   "weighting": "strat",
+   "what": "kernel order 1 (odd) vs order 2 (full)",
+   "rel": 4.911045783982195e-15,
+   "tol": 1e-08,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "seed": 7,
+   "weighting": "kernel",
+   "what": "KS vs K2 (shapiq)",
+   "rel": 9.742023638844976e-07,
+   "tol": 1e-05,
+   "ok": true
+  },
+  {
+   "n": 16,
+   "seed": 7,
+   "weighting": "kernel",
+   "what": "kernel order 1 (odd) vs order 2 (full)",
+   "rel": 8.129204554227418e-15,
+   "tol": 1e-08,
+   "ok": true
+  }
+ ],
+ "date": "2026-11-14 02:12"
+}

@@ -1,0 +1,13 @@
+check,cases,max_dev,note
+raw factor from weights vs stored noise_factor_exact,1350,3.7028505545253216e-14,relative
+"shifted factor from weights vs closed form (all rules, n, seeds)",990,0.0024666995559941575,relative; n = 12 arrays are not generic
+"same, n != 12",840,5.465090549658932e-16,relative
+tau = 0: shifted error with and without the noise term,254580,1.504241204540103e-16,nmse units; identical by construction (sigma = 0)
+shifted squared error below 0 before clipping,233,2.770576383056425e-31,nmse units; clipped at 0
+naive per-draw identity sq - gap~^2/n vs correct (tau > 0),2771220,6.373056522232986,"relative; median 2.20e-09; the naive form ignores the noise on v(N), v(empty)"
+naive identity at row level (mean over draws) vs correct (tau > 0),170880,0.9552729342637832,relative; median 2.97e-09
+tau = 0 rules: G shifted (identity) vs item R direct shifted nmse,5730,4.286862674824381e-09,"relative, floor 1e-16; raw nmse G vs R: 4.6e-09"
+"direct rerun (stored direct_check.csv): shifted, direct vs formula",512,5.683647214503597e-12,relative
+"direct rerun (stored): raw, rerun vs stored",512,0.0,relative
+direct rerun (stored): naive identity sq - gap~^2/n (unclipped) vs direct,512,1.9500670187471352,"relative; per table: adult_census mlp 0 0.89, bike_sharing knn 3 0.56, breast_cancer knn 0 1.23, breast_cancer svm 21 1.95; clipped at 0: 1.49; the size depends on the table"
+"direct rerun (stored): shifted deviation from tau = 0, direct vs formula",512,2.8772396372422617e-11,relative

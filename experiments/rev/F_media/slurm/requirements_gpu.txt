@@ -1,0 +1,15 @@
+# GPU node (Python 3.11, system PyTorch 2.10.0+cu128 reused through --system-site-packages; torch is
+# NOT listed so pip never downloads a second copy). Licences: numpy/scipy/scikit-image/pandas BSD-3,
+# pillow MIT-CMU, transformers/tokenizers/safetensors/huggingface_hub Apache-2.0. Exact pins where
+# they matter for the game definition (tokenizer, model code, segmenter); numpy, scipy, pillow and
+# pandas resolve to the newest versions for Python 3.11 and are recorded by setup_gpu_env.sh.
+transformers==5.22.2
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface_hub==2.4.0
+scikit-image==0.26.0
+numpy
+scipy
+pillow
+pandas
+# torchvision==0.25.0 is installed separately with --no-deps by setup_gpu_env.sh (Qwen3-VL processor).

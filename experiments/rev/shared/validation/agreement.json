@@ -1,0 +1,15 @@
+{
+ "part": "agreement",
+ "passed": true,
+ "n_rows": 89,
+ "finished": "2026-11-14 01:46:12",
+ "versions": {
+  "python": "3.12.15",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "shapiq": "1.8.0",
+  "machine": "arm64",
+  "system": "Darwin"
+ },
+ "max_rel_diff": 1.4324371327828371e-09
+}
